@@ -1,7 +1,9 @@
 // Colla tra il registro delle scene (puro) e i moduli di disegno copiati dalla prova.
-// Le schermate parlano per id del catalogo; qui si passa al nome della scena (lat, squat, panca).
-import { creaScenaA, PARTI, intensitaLat } from './scene/scena-a.js';
-import { SCENE } from './scene/registro.js';
+// Le schermate parlano per id del catalogo; qui si passa al nome della scena (lat, squat, panca)
+// oppure, per le scene descritte, alla descrizione dell'esercizio (scene/scena-descritta.js).
+import { creaScenaA, creaScenaConf, PARTI, intensitaLat } from './scene/scena-a.js';
+import { SCENE, descrizioneDi } from './scene/registro.js';
+import { confDescritta, partiDescritte } from './scene/scena-descritta.js';
 import { faseSforzo } from './ritmo.js';
 
 const NS = 'http://www.w3.org/2000/svg';
@@ -28,17 +30,28 @@ const scenaDi = (esercizioId) => (Object.prototype.hasOwnProperty.call(SCENE, es
 // Esercizio senza scena: l'svg resta vuoto e aggiorna non fa nulla (le schermate mostrano un testo al suo posto).
 export function creaDisegno(svg, esercizioId, { modo = 'serie', rapporto } = {}) {
   const scena = scenaDi(esercizioId);
-  if (!scena) {
+  const vuoto = () => {
     while (svg.firstChild) svg.firstChild.remove();
     return { aggiorna() {} };
-  }
+  };
+  if (!scena) return vuoto();
   const r = rapporto ?? rapportoDi(svg, 5 / 6);
+  if (scena === 'descritta') {
+    const desc = descrizioneDi(esercizioId);
+    try {
+      return creaScenaConf(svg, confDescritta(desc), { modo, parti: modo === 'prepara' ? partiDescritte(desc) : null, rapporto: r });
+    } catch (e) {
+      console.error(e);
+      return vuoto();
+    }
+  }
   return creaScenaA(svg, scena, { modo, parti: modo === 'prepara' ? PARTI[scena] : null, rapporto: r });
 }
 
 // Le parti numerate di «Prepara l'attrezzo» (stessi numeri dei bollini sul disegno).
 export function partiDi(esercizioId) {
   const scena = scenaDi(esercizioId);
+  if (scena === 'descritta') return partiDescritte(descrizioneDi(esercizioId)).map(({ nome, cosa }) => ({ nome, cosa }));
   return scena ? PARTI[scena].map(({ nome, cosa }) => ({ nome, cosa })) : [];
 }
 

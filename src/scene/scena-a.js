@@ -203,8 +203,14 @@ let progressivo = 0;
 // modo 'serie': inquadratura sul gesto; nella lat la cima della torre sfuma.
 // rapporto = altezza / larghezza del riquadro in cui finirà il disegno: la scena lo riempie.
 // Restituisce { aggiorna(d, sforzo, { muscoli }) }: d = 0 posizione di partenza, 1 fine della prima fase.
-export function creaScenaA(svg, idEs, { modo = 'serie', parti = null, rapporto = 1.08 } = {}) {
-  const conf = SCENE[idEs];
+export function creaScenaA(svg, idEs, opzioni = {}) {
+  return { ...creaScenaConf(svg, SCENE[idEs], opzioni), id: idEs };
+}
+
+// Come creaScenaA, ma con la configurazione della scena passata da fuori (le scene descritte, scena-descritta.js):
+// { camera, scena(t, cam, respiro), colonne, inquadra(cam, modo, W, H, conParti), sfuma?, respiro? }.
+// Con respiro (le tenute) la figura ferma respira: aggiorna va chiamata a ogni fotogramma, come già fanno le schermate.
+export function creaScenaConf(svg, conf, { modo = 'serie', parti = null, rapporto = 1.08 } = {}) {
   const W = 360, H = Math.round(W * Math.min(1.7, Math.max(0.7, rapporto)));
   const id = `a${progressivo++}`;
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
@@ -231,15 +237,18 @@ export function creaScenaA(svg, idEs, { modo = 'serie', parti = null, rapporto =
     : null;
 
   let ultimo = '';
+  const inizio = Date.now();
   function aggiorna(d, sforzo = 0.6, { muscoli = true } = {}) {
     const t = Math.max(0, Math.min(1, d));
-    const chiave = `${t.toFixed(4)}|${sforzo.toFixed(3)}|${muscoli}`;
+    // Respiro delle tenute: un ciclo ogni 4 secondi, a passi di un trentesimo.
+    const respiro = conf.respiro ? Math.round(((Date.now() - inizio) / 4000 % 1) * 30) / 30 : 0;
+    const chiave = `${t.toFixed(4)}|${sforzo.toFixed(3)}|${muscoli}|${respiro}`;
     if (chiave === ultimo) return;
     ultimo = chiave;
-    const sc = conf.scena(t, cam);
+    const sc = conf.scena(t, cam, respiro);
     strato.innerHTML = disegnaA(sc.prims, { id, intensita: sforzo, muscoli }); // markup fatto solo di numeri e colori
     if (bollini) bollini(sc.ancore);
   }
   aggiorna(0, 0.6, { muscoli: !parti });
-  return { aggiorna, id: idEs, modo };
+  return { aggiorna, modo };
 }

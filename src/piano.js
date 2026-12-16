@@ -63,7 +63,7 @@ export const SLOT_SEDUTE = {
   basso: ['gambe-squat', 'gambe-anca', 'gambe-anca', 'gambe-affondo', 'polpacci', 'gambe-anca', 'core'],
 };
 
-export const SLOT_PER_MINUTI = { 30: 4, 45: 5, 60: 6 };
+export const SLOT_PER_MINUTI = { 30: 4, 45: 5, 60: 7 };
 
 // Schemi usati per riempire gli slot che non si possono coprire (attrezzi, zone o esercizi senza scena).
 export const RISERVA = ['core', 'gambe-anca', 'polpacci', 'gambe-affondo', 'gambe-squat', 'tirata-orizzontale', 'tirata-verticale', 'spinta-orizzontale', 'spinta-verticale'];
@@ -209,8 +209,10 @@ export function generaPiano(profilo, oggi, catalogo, conScena) {
       const e = scegli(schema, slot.length + i, ammessi, usatiPiano, usatiSeduta, profilo.obiettivo);
       if (e) aggiungi(e);
     }
-    // Il core resta in fondo.
-    slot.sort((a, b) => (a.schema === 'core') - (b.schema === 'core'));
+    // Ordine nella seduta: prima i multiarticolari, poi gli isolamenti, in fondo il core (sort stabile).
+    // Le chiavi si danno dopo, per posizione: ogni slot ha la sua chiave (A1, A2…) anche con l'ordine nuovo.
+    const rango = (s) => (s.schema === 'core' ? 2 : s.multi ? 0 : 1);
+    slot.sort((a, b) => rango(a) - rango(b));
     if (slot.length >= 1 && slot.length <= 3) pochi = true;
     adattaAlTempo(slot, minuti, livello);
     for (const s of slot) delete s.multi;

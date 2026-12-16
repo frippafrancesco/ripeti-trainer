@@ -2,7 +2,7 @@
 // Cambiando VERSIONE_CACHE (e l'elenco qui sotto) l'app si aggiorna e le cache vecchie spariscono.
 // Il nome non inizia con «ripeti-»: il service worker della prima Ripeti cancella ogni cache con quel prefisso,
 // se le due app finiscono sullo stesso indirizzo.
-const VERSIONE_CACHE = 'trainer-ripeti-3';
+const VERSIONE_CACHE = 'trainer-ripeti-4';
 // Le cache vecchie di questa app (prima del 3 si chiamavano «ripeti-trainer-<n>»): solo queste si cancellano.
 const PREFISSI_VECCHI = ['trainer-ripeti-', 'ripeti-trainer-'];
 
@@ -51,6 +51,15 @@ const FILE = [
   './src/scene/scena-squat.js',
   './src/scene/stili-disegno.js',
   './src/scene/stili-scena.js',
+  './src/scene/scena-descritta.js',
+  './src/scene/attrezzi.js',
+  './src/scene/muscoli.js',
+  './src/scene/descrizioni/indice.js',
+  './src/scene/descrizioni/pilota.js',
+  './src/scene/descrizioni/in-piedi.js',
+  './src/scene/descrizioni/a-terra.js',
+  './src/scene/descrizioni/macchine.js',
+  './src/scene/descrizioni/cavi.js',
   './src/schermate/accoglienza.js',
   './src/schermate/oggi.js',
   './src/schermate/vista-piano.js',

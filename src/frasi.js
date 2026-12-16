@@ -1,7 +1,10 @@
 // Catalogo di tutte le frasi che l'app dice a voce.
 // Ogni chiave può avere una clip registrata in audio/<chiave>.mp3 (elencata in audio/elenco.json);
 // se la clip non c'è, la voce di sistema legge il testo qui sotto.
-// Nessuna frase viene composta al volo: per cambiare cosa si sente, si cambia solo questo file.
+// Nessuna frase viene composta al volo: per cambiare cosa si sente, si cambia questo file;
+// fanno eccezione le frasi di preparazione delle scene descritte, che stanno nella loro descrizione
+// (campo «voce», in scene/descrizioni/) e arrivano qui con frasiPreparazione().
+import { frasiPreparazione } from './scene/registro.js';
 
 export const FRASI = {
   // Numeri: ripetizioni e conto alla rovescia
@@ -32,6 +35,7 @@ export const FRASI = {
   'prep_squat-a-corpo-libero': 'Ora lo squat a corpo libero. Ti basta uno spazio libero di due passi. Quando sei pronto, tocca Inizia la serie.',
   'prep_distensioni-con-manubri-su-panca': 'Ora la panca con manubri. Trova una panca piana e due manubri leggeri. Quando sei pronto, tocca Inizia la serie.',
 
+  ...frasiPreparazione(),
   prep_generico: 'Prepara l\'attrezzo. Quando sei pronto, tocca Inizia la serie.',
 
   // Serie di prova e peso

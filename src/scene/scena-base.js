@@ -223,8 +223,8 @@ export function costruttore(cam) {
 // ps = posa: T(s, du, df) punto nel riferimento del busto (s di lato, du lungo la schiena, df verso il petto),
 // u, f assi del busto, lat = asse di lato (s = +1 / -1), collo, testa, tu, tf (assi della testa),
 // lato[s] = { S spalla, E gomito, W polso, G presa, Hj anca, K ginocchio, A caviglia, pf direzione del piede,
-//             mano: { asse, avvolgi } }.
-// opz.prof: regole di profondità dei gruppi; opz.coscia / busto / braccio / spalla: muscoli in ambra.
+//             mano: { asse, avvolgi } }; le scene descritte aggiungono giu (verso della pianta) e dita.
+// opz.prof: regole di profondità dei gruppi; opz.coscia / polpaccio / busto / braccio / spalla: muscoli in ambra.
 // Restituisce il lato vicino a chi guarda (s0) e la profondità del busto.
 
 const piano = (p, y) => [p[0], y, p[2]];
@@ -249,6 +249,21 @@ export function manichino(k, ps, opz = {}) {
     k.corpo(g, 'pantaloncini', [[Hj, 9.1], [mix(Hj, K, 0.38), 8.4]]);
     if (opz.coscia) opz.coscia(k, g, s, l, s === s0);
     k.corpo(g, 'pelle', [[K, 5.6], [add(mix(K, A, 0.3), mul(l.polpaccio || pf, -2.6)), 6.2], [A, 3.5]]);
+    if (opz.polpaccio) opz.polpaccio(k, g, s, l, s === s0);
+    if (l.giu) {
+      // Piede orientato (scene descritte): giu = verso cui guarda la pianta. Con giu = [0, -1, 0]
+      // e la caviglia a 9 cm da terra è identico al piede appoggiato qui sotto.
+      // l.dita (facoltativo): centro delle dita, che restano a terra quando il tallone si alza.
+      const giu = l.giu;
+      const fl = cross(mul(giu, -1), pf);
+      k.corpo(g, 'scarpa', [
+        [add(A, giu, mul(pf, -0.5)), 4.2],
+        [add(A, mul(pf, -4), mul(giu, 5.4)), 3.6],
+        [add(A, mul(pf, 12), mul(fl, 1.5 * s), mul(giu, 5.2)), 4.2],
+        [add(l.dita || add(A, mul(pf, 19), mul(giu, 5.6)), mul(fl, 2 * s)), 3.2],
+      ], { asse: false });
+      continue;
+    }
     const fl = cross(UP, pf);
     k.corpo(g, 'scarpa', [
       [add(A, [0, -1, 0], mul(pf, -0.5)), 4.2],

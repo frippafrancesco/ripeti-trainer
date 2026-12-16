@@ -3,7 +3,7 @@
 import { h, riempi } from './h.js';
 import { carica, salva } from './store.js';
 import { caricaCatalogo } from './catalogo.js';
-import { idConScena } from './scene/registro.js';
+import { idConScena, conTestiDelleScene } from './scene/registro.js';
 import { generaPiano } from './piano.js';
 import { sicurezzaOk } from './profilo.js';
 import { destinazione } from './accesso.js';
@@ -210,7 +210,7 @@ async function avviaServiceWorker() {
 async function avvia() {
   avviaServiceWorker();
   try {
-    app.catalogo = await caricaCatalogo();
+    app.catalogo = conTestiDelleScene(await caricaCatalogo());
   } catch (e) {
     console.error(e);
     document.body.classList.add('senza-barra');
