@@ -426,3 +426,7 @@ a.voce-es { color: inherit; text-decoration: none; min-height: 44px; }
 .prog-seduta { display: flex; flex-direction: column; gap: 2px; border-radius: 18px; padding: var(--spazio-3) var(--spazio-4); }
 .prog-seduta-data { font-weight: 600; }
 .prog-seduta-serie { font-size: 15px; color: var(--chiaro-2); font-variant-numeric: tabular-nums; }
+
+/* «So già il mio peso»: comando secondario sotto le righe di «Prepara l'attrezzo», solo per gli esercizi in prova con i chili. */
+.all-peso-noto:empty { display: none; }
+.all-peso-noto .btn-peso-noto { min-height: 44px; padding: 0; font-size: 17px; text-decoration: underline; text-underline-offset: 4px; }

@@ -3,6 +3,10 @@ import { LIVELLI, ZONE, COLORI_ELASTICO, ATTREZZI_CASA, SEMPRE_A_CASA, ATTREZZI_
 
 export const OBIETTIVI = ['tonificare', 'dimagrire', 'forza', 'stare-meglio'];
 export const MINUTI = [30, 45, 60];
+// Su cosa puntare: tutto il corpo in modo equilibrato (predefinito) o più lavoro per gambe e glutei.
+// Un profilo salvato prima della domanda non ha il campo e vale «equilibrio».
+export const FOCUS = ['equilibrio', 'gambe-glutei'];
+export const focusDi = (profilo) => (profilo?.focus === 'gambe-glutei' ? 'gambe-glutei' : 'equilibrio');
 
 export const eData = (d) => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d);
 const eLista = (l) => Array.isArray(l);
@@ -35,6 +39,7 @@ export function profiloValido(p) {
   if (!eLista(p.attrezzi) || !eLista(p.manubriKg) || !eLista(p.elastici) || !eLista(p.zone)) return false;
   if (!giorniPossibili(p.livello).includes(p.giorniSettimana)) return false;
   if (!MINUTI.includes(p.minuti)) return false;
+  if (p.focus !== undefined && !FOCUS.includes(p.focus)) return false;
   if (!p.zone.every((z) => ZONE.includes(z))) return false;
   if (!p.elastici.every((e) => COLORI_ELASTICO.includes(e))) return false;
   if (!p.manubriKg.every((k) => typeof k === 'number' && k >= 0.5 && k <= 50 && Number.isInteger(k * 4))) return false;

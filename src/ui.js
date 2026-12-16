@@ -43,8 +43,10 @@ const FOCALIZZABILI = 'button:not([disabled]), [href], input:not([disabled]), se
 
 // Apre una finestra a foglio dal basso. `corpo` e `azioni` sono nodi o liste di nodi.
 // Restituisce {chiudi}. `alChiudere` viene chiamata una sola volta alla chiusura.
-export function apriFinestra({ titolo, corpo = [], azioni = [], alChiudere = null }) {
+// `attesaTocco` (ms): per quel tempo un tocco sullo sfondo non chiude (il secondo tocco di un doppio tocco).
+export function apriFinestra({ titolo, corpo = [], azioni = [], alChiudere = null, attesaTocco = 0 }) {
   const precedente = document.activeElement;
+  const apertaAlle = Date.now();
   const idTitolo = 'finestra-titolo-' + Math.random().toString(36).slice(2, 8);
   let chiusa = false;
   const sfondo = h('div', { class: 'finestra-sfondo' });
@@ -72,7 +74,7 @@ export function apriFinestra({ titolo, corpo = [], azioni = [], alChiudere = nul
     if (e.shiftKey && document.activeElement === primo) { e.preventDefault(); ultimo.focus(); }
     else if (!e.shiftKey && document.activeElement === ultimo) { e.preventDefault(); primo.focus(); }
   }
-  sfondo.addEventListener('click', chiudi);
+  sfondo.addEventListener('click', () => { if (Date.now() - apertaAlle >= attesaTocco) chiudi(); });
   document.addEventListener('keydown', tasti, true);
   document.body.classList.add('finestra-aperta');
   document.body.append(sfondo, finestra);

@@ -178,6 +178,38 @@ export function perManubrio(esercizio) {
   return tipoCarico(esercizio) === 'kg' && esercizio.carico.attrezzo === 'manubri';
 }
 
+// «So già il mio peso»: il peso scritto dalla persona per un esercizio con il carico in chili. Si legge come i pesi
+// dei manubri (virgola o punto, «kg» facoltativo) e deve stare tra il primo e l'ultimo gradino dell'attrezzo
+// (a casa: tra i manubri che ha). Si arrotonda al gradino più vicino, a metà strada al più leggero, e `nota` lo dice.
+// { ok: true, valore, nota } oppure { ok: false, messaggio }.
+const elencoKg = (l) => (l.length === 1 ? kg(l[0]) : `${l.slice(0, -1).map(kg).join(', ')} o ${kg(l[l.length - 1])}`);
+export function leggiPesoNoto(testo, esercizio, profilo) {
+  const scala = tipoCarico(esercizio) === 'kg' ? scalaDi(esercizio, profilo) : null;
+  if (!scala || !scala.length) return { ok: false, messaggio: 'Questo esercizio non si fa con un peso in chili.' };
+  const min = scala[0];
+  const max = scala[scala.length - 1];
+  const casa = manubriDiCasa(esercizio, profilo);
+  let messaggio;
+  if (casa) messaggio = `Scrivi il peso di uno dei tuoi manubri: ${elencoKg(scala)} kg.`;
+  else if (perManubrio(esercizio)) messaggio = `Scrivi il peso di un manubrio, tra ${kg(min)} e ${kg(max)} kg.`;
+  else {
+    const esempio = scala.reduce((m, v) => (Math.abs(v - 30) < Math.abs(m - 30) ? v : m), min);
+    messaggio = `Scrivi un peso tra ${kg(min)} e ${kg(max)} kg, per esempio ${kg(esempio)}.`;
+  }
+  const m = /^(\d+(?:[.,]\d+)?)\s*(?:kg)?$/i.exec(String(testo ?? '').trim());
+  if (!m) return { ok: false, messaggio };
+  const scritto = Number(m[1].replace(',', '.'));
+  if (!(scritto >= min && scritto <= max)) return { ok: false, messaggio };
+  const valore = scala.reduce((v, x) => (Math.abs(x - scritto) < Math.abs(v - scritto) - 1e-9 ? x : v), min);
+  let nota = null;
+  if (Math.abs(valore - scritto) > 1e-9) {
+    nota = casa
+      ? `Il tuo manubrio più vicino è da ${kg(valore)} kg: uso quello.`
+      : `Uso ${descriviCarico(esercizio, valore)}, il peso più vicino per questo attrezzo.`;
+  }
+  return { ok: true, valore, nota };
+}
+
 export function descriviCarico(esercizio, valore) {
   switch (tipoCarico(esercizio)) {
     case 'kg':

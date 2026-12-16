@@ -43,6 +43,7 @@ export const FRASI = {
   giudizio: 'Com\'è andata? Facile, giusto o troppo?',
   cambia_lato: 'Cambia lato.',
   peso_fissato: 'Bene: questo è il tuo punto di partenza.',
+  peso_noto: 'Bene: si parte dal tuo peso. Quando sei pronto, tocca Inizia la serie.',
 
   // Durante la serie
   via: 'Via!',

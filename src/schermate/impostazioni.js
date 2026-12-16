@@ -209,7 +209,7 @@ export function mostra(radice, app) {
   const salvaImp = () => app.salva();
 
   const riassunto = profilo
-    ? `${OBIETTIVI[profilo.obiettivo] ?? ''} · ${profilo.giorniSettimana} giorni · ${profilo.minuti} minuti`
+    ? `${OBIETTIVI[profilo.obiettivo] ?? ''}${profilo.focus === 'gambe-glutei' ? ' · gambe e glutei' : ''} · ${profilo.giorniSettimana} giorni · ${profilo.minuti} minuti`
     : '';
   const rifai = async () => {
     const haSost = Object.keys(stato.piano?.sostituzioni ?? {}).length > 0;

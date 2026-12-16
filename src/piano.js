@@ -1,7 +1,7 @@
 // Generatore della scheda di allenamento. Modulo puro: niente DOM, niente date nascoste.
 // Catalogo ed elenco degli esercizi con scena arrivano sempre come parametri (mai importati da qui).
 import { SCHEMI_SCHEDA, LIVELLI } from './catalogo.js';
-import { attrezziDisponibili } from './profilo.js';
+import { attrezziDisponibili, focusDi } from './profilo.js';
 import { ritmoPer, ciclo } from './ritmo.js';
 import { secondiStimati } from './calendario.js';
 import { chiaveGiorno } from './formato.js';
@@ -30,6 +30,21 @@ export const SUDDIVISIONI = {
   esperto: { 2: SPINTA_TIRATA_GAMBE, 3: SPINTA_TIRATA_GAMBE, 4: SPINTA_TIRATA_GAMBE, 5: ['spinta', 'tirata', 'gambe', 'alto', 'basso'] },
 };
 
+// Focus «gambe e glutei» (intermedio ed esperto): tre sedute di gambe su quattro, e la parte alta senza spinte
+// orizzontali (petto). Con 5 giorni «Schiena, spalle e braccia» torna due volte: le sedute hanno lettere e chiavi
+// diverse (B e E), e la seconda prende esercizi non ancora usati nel piano quando ci sono.
+const GLUTEI = {
+  2: ['basso-a', 'corpo-glutei'],
+  3: ['basso-a', 'alto-tono', 'basso-b'],
+  4: ['basso-a', 'alto-tono', 'basso-b', 'corpo-glutei'],
+  5: ['basso-a', 'alto-tono', 'basso-b', 'corpo-glutei', 'alto-tono'],
+};
+export const SUDDIVISIONI_GLUTEI = {
+  principiante: SUDDIVISIONI.principiante,
+  intermedio: GLUTEI,
+  esperto: GLUTEI,
+};
+
 export const NOMI_SEDUTA = {
   'corpo-a': 'Corpo intero A',
   'corpo-b': 'Corpo intero B',
@@ -43,6 +58,8 @@ export const NOMI_SEDUTA = {
   gambe: 'Gambe',
   alto: 'Parte alta',
   basso: 'Parte bassa',
+  'alto-tono': 'Schiena, spalle e braccia',
+  'corpo-glutei': 'Corpo intero, glutei in più',
 };
 
 // Per ogni tipo di seduta: 7 schemi in ordine (prima i multiarticolari, poi gli isolamenti, core in fondo).
@@ -61,12 +78,25 @@ export const SLOT_SEDUTE = {
   gambe: ['gambe-squat', 'gambe-anca', 'gambe-affondo', 'polpacci', 'gambe-anca', 'gambe-squat', 'core'],
   alto: ['spinta-orizzontale', 'tirata-verticale', 'spinta-verticale', 'tirata-orizzontale', 'spalle-isolamento', 'braccia-bicipiti', 'braccia-tricipiti'],
   basso: ['gambe-squat', 'gambe-anca', 'gambe-anca', 'gambe-affondo', 'polpacci', 'gambe-anca', 'core'],
+  'alto-tono': ['tirata-verticale', 'tirata-orizzontale', 'spinta-verticale', 'spalle-isolamento', 'braccia-tricipiti', 'braccia-bicipiti', 'core'],
+  'corpo-glutei': ['gambe-affondo', 'tirata-verticale', 'gambe-anca', 'spinta-verticale', 'gambe-anca', 'tirata-orizzontale', 'core'],
 };
+
+// Schemi di un tipo di seduta per il focus. Con «gambe e glutei» le sedute a corpo intero di chi comincia restano
+// quelle, ma il primo slot di braccia o spalle diventa un esercizio per glutei e anca.
+export function slotDelTipo(tipo, focus) {
+  const tabella = SLOT_SEDUTE[tipo];
+  if (focus !== 'gambe-glutei' || !tipo.startsWith('corpo-') || tipo === 'corpo-glutei') return tabella;
+  const i = tabella.findIndex((s) => s.startsWith('braccia-') || s === 'spalle-isolamento');
+  return i < 0 ? tabella : tabella.map((s, k) => (k === i ? 'gambe-anca' : s));
+}
 
 export const SLOT_PER_MINUTI = { 30: 4, 45: 5, 60: 7 };
 
 // Schemi usati per riempire gli slot che non si possono coprire (attrezzi, zone o esercizi senza scena).
 export const RISERVA = ['core', 'gambe-anca', 'polpacci', 'gambe-affondo', 'gambe-squat', 'tirata-orizzontale', 'tirata-verticale', 'spinta-orizzontale', 'spinta-verticale'];
+// Con il focus «gambe e glutei» la spinta orizzontale (petto) è l'ultima riserva: entra solo se nient'altro va bene.
+const RISERVA_GLUTEI = [...RISERVA.filter((s) => s !== 'spinta-orizzontale'), 'spinta-orizzontale'];
 
 const LETTERE = ['A', 'B', 'C', 'D', 'E'];
 const AVVISO_VUOTA = 'Per ora nessun esercizio disegnato va bene per le tue risposte. Prova a cambiare attrezzi o dolori nelle domande.';
@@ -175,7 +205,9 @@ function adattaAlTempo(slot, minuti, livello) {
 
 export function generaPiano(profilo, oggi, catalogo, conScena) {
   const livello = LIVELLI.includes(profilo.livello) ? profilo.livello : 'principiante';
-  const tabellaGiorni = SUDDIVISIONI[livello];
+  const focus = focusDi(profilo);
+  const tabellaGiorni = (focus === 'gambe-glutei' ? SUDDIVISIONI_GLUTEI : SUDDIVISIONI)[livello];
+  const riserva = focus === 'gambe-glutei' ? RISERVA_GLUTEI : RISERVA;
   const giorni = Math.max(2, Math.min(5, profilo.giorniSettimana ?? 2));
   const tipi = tabellaGiorni[giorni] ?? tabellaGiorni[Math.max(...Object.keys(tabellaGiorni).map(Number))];
   const minuti = SLOT_PER_MINUTI[profilo.minuti] ? profilo.minuti : 45;
@@ -188,7 +220,7 @@ export function generaPiano(profilo, oggi, catalogo, conScena) {
   let pochi = false;
 
   tipi.forEach((tipo, i) => {
-    const tabella = SLOT_SEDUTE[tipo];
+    const tabella = slotDelTipo(tipo, focus);
     const voci = tabella.slice(0, nSlot);
     const usatiSeduta = new Set();
     const slot = [];
@@ -203,7 +235,7 @@ export function generaPiano(profilo, oggi, catalogo, conScena) {
     });
     // Slot rimasti vuoti: si riempiono con schemi di riserva, prima quelli della seduta tagliati per la durata;
     // un solo esercizio per schema.
-    for (const schema of [...tabella.slice(nSlot), ...RISERVA]) {
+    for (const schema of [...tabella.slice(nSlot), ...riserva]) {
       if (slot.length >= voci.length) break;
       if (slot.some((s) => s.schema === schema)) continue;
       const e = scegli(schema, slot.length + i, ammessi, usatiPiano, usatiSeduta, profilo.obiettivo);

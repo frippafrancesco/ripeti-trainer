@@ -5,7 +5,7 @@ import { trovaEsercizio, COLORI_ELASTICO } from './catalogo.js';
 import { prossimaSeduta } from './calendario.js';
 import { esercizioDelloSlot, esercizioAmmesso } from './piano.js';
 import { tipoRitmo } from './ritmo.js';
-import { partenza, valoreValido, passoProva, proponi, descriviCarico, gradino } from './progressione.js';
+import { partenza, valoreValido, passoProva, proponi, descriviCarico, gradino, scalaDi } from './progressione.js';
 import { nuovoRecupero } from './timer.js';
 import { chiaveGiorno, kg as formatoKg } from './formato.js';
 
@@ -152,6 +152,36 @@ export function giudica(c, giudizio, ctx) {
   }
   if (x.serie.length < x.slot.serie) return recupera(c, x.slot.recupero, adesso);
   return prossimo(c);
+}
+
+// «So già il mio peso»: si può dire solo in «Prepara l'attrezzo», per un esercizio ancora in prova, con il carico
+// in chili e prima di qualsiasi serie.
+export function puoDireIlPeso(c, catalogo) {
+  const x = c?.fase === 'prepara' ? corrente(c) : null;
+  if (!x || !x.prova || x.fissato || x.serie.length > 0) return false;
+  return trovaEsercizio(x.esercizioId, catalogo || [])?.carico?.tipo === 'kg';
+}
+
+// Applica il peso detto dalla persona (un valore della scala dell'attrezzo, già letto con leggiPesoNoto): l'esercizio
+// esce dalla prova e la seduta prosegue con le serie della scheda, partendo dal minimo delle ripetizioni (come dopo una
+// prova finita). Il peso entra subito anche nei carichi: resta per la volta dopo anche se l'esercizio si salta o la
+// seduta non si salva. Fuori dalle condizioni di puoDireIlPeso, o con un valore fuori scala, non cambia nulla.
+export function usaPesoNoto(c, stato, valore, ctx) {
+  const { catalogo, adesso } = ctx;
+  if (!puoDireIlPeso(c, catalogo)) return c;
+  const x = corrente(c);
+  const es = trovaEsercizio(x.esercizioId, catalogo || []);
+  const scala = scalaDi(es, stato.profilo);
+  if (typeof valore !== 'number' || !scala || !scala.includes(valore)) return c;
+  x.prova = false;
+  x.fissato = true;
+  x.valore = valore;
+  x.reps = x.slot.repMin;
+  stato.carichi = {
+    ...(stato.carichi || {}),
+    [es.id]: { valore, reps: x.reps, fissato: true, motivo: 'Peso scritto da te: si parte da qui.', aggiornatoIl: chiaveGiorno(new Date(adesso)) },
+  };
+  return c;
 }
 
 export function saltaEsercizio(c) {

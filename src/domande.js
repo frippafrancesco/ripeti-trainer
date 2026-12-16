@@ -1,7 +1,7 @@
 // Domande iniziali e di sicurezza: validazione dei passi e costruzione di profilo e sicurezza.
 // Modulo puro, senza DOM né date nascoste: la data arriva come parametro.
 import { LIVELLI, ZONE, COLORI_ELASTICO, ATTREZZI_CASA } from './catalogo.js';
-import { OBIETTIVI, MINUTI, giorniPossibili, leggiPeso, aggiungiPeso, serveIlMedico, sicurezzaOk, eData } from './profilo.js';
+import { OBIETTIVI, MINUTI, FOCUS, focusDi, giorniPossibili, leggiPeso, aggiungiPeso, serveIlMedico, sicurezzaOk, eData } from './profilo.js';
 import { applicaSicurezza } from './accesso.js';
 
 export const DOMANDE_SICUREZZA = ['cuore', 'petto', 'gravidanza', 'medico'];
@@ -16,7 +16,7 @@ export const TESTI_SICUREZZA = [
 
 export function rispostaVuota() {
   return {
-    obiettivo: null, livello: null, luogo: null,
+    obiettivo: null, focus: null, livello: null, luogo: null,
     attrezzi: [], manubriKg: [], elastici: [],
     giorniSettimana: null, minuti: null,
     zone: [], zoneScelte: false,
@@ -35,7 +35,7 @@ export function rispostePartendoDa(profilo, sicurezza) {
   const r = rispostaVuota();
   if (profilo) {
     Object.assign(r, {
-      obiettivo: profilo.obiettivo, livello: profilo.livello, luogo: profilo.luogo,
+      obiettivo: profilo.obiettivo, focus: focusDi(profilo), livello: profilo.livello, luogo: profilo.luogo,
       attrezzi: [...profilo.attrezzi], manubriKg: [...profilo.manubriKg], elastici: [...profilo.elastici],
       giorniSettimana: profilo.giorniSettimana, minuti: profilo.minuti,
       zone: [...profilo.zone], zoneScelte: true,
@@ -68,7 +68,7 @@ export function spuntaMedico(r, spuntata) {
 }
 
 export function passiDa(r) {
-  return ['obiettivo', 'livello', 'dove', ...(r.luogo === 'casa' ? ['attrezzi'] : []), 'orario', 'zone', 'sicurezza'];
+  return ['obiettivo', 'focus', 'livello', 'dove', ...(r.luogo === 'casa' ? ['attrezzi'] : []), 'orario', 'zone', 'sicurezza'];
 }
 
 export function normalizzaOrario(r) {
@@ -97,6 +97,7 @@ export function puoSalvarePerDopo(r) {
 export function passoValido(id, r) {
   switch (id) {
     case 'obiettivo': return OBIETTIVI.includes(r.obiettivo);
+    case 'focus': return FOCUS.includes(r.focus);
     case 'livello': return LIVELLI.includes(r.livello);
     case 'dove': return r.luogo === 'casa' || r.luogo === 'palestra';
     case 'attrezzi':
@@ -126,7 +127,7 @@ export function costruisciProfilo(r, oggi, precedente) {
   const casa = r.luogo === 'casa';
   const attrezzi = casa ? ATTREZZI_CASA.filter((a) => r.attrezzi.includes(a)) : [];
   return {
-    obiettivo: r.obiettivo, livello: r.livello, luogo: r.luogo,
+    obiettivo: r.obiettivo, focus: FOCUS.includes(r.focus) ? r.focus : 'equilibrio', livello: r.livello, luogo: r.luogo,
     attrezzi,
     manubriKg: attrezzi.includes('manubri') ? [...r.manubriKg].sort((a, b) => a - b) : [],
     elastici: attrezzi.includes('elastico') ? COLORI_ELASTICO.filter((c) => r.elastici.includes(c)) : [],

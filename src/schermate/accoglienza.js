@@ -21,6 +21,11 @@ const OBIETTIVI = [
   ['forza', 'Diventare più forte'],
   ['stare-meglio', 'Stare meglio'],
 ];
+// Su cosa puntare: titolo e una riga di spiegazione.
+const FOCUS = [
+  ['equilibrio', ['Tutto il corpo', 'Lavori tutti i muscoli in modo equilibrato.']],
+  ['gambe-glutei', ['Gambe e glutei', 'Più esercizi per gambe e glutei, meno per la parte alta.']],
+];
 const LIVELLI = [
   ['principiante', 'Comincio adesso o ricomincio'],
   ['intermedio', 'Mi alleno da qualche mese'],
@@ -37,9 +42,12 @@ const maiuscola = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 const DOMANDE = TESTI_SICUREZZA;
 
 // ---------- Pezzi di interfaccia ----------
-function scelta(titolo, selezionata, alClic, tipo = 'radio') {
+// `testo` è il titolo, oppure [titolo, riga di spiegazione].
+function scelta(testo, selezionata, alClic, tipo = 'radio') {
+  const [titolo, sotto] = Array.isArray(testo) ? testo : [testo, null];
   return h('button', { class: 'scelta', type: 'button', role: tipo, 'aria-checked': String(!!selezionata), onclick: alClic },
-    h('span', { class: 'scelta-testo' }, h('span', { class: 'scelta-titolo' }, titolo)),
+    h('span', { class: 'scelta-testo' }, h('span', { class: 'scelta-titolo' }, titolo),
+      sotto ? h('span', { class: 'scelta-sotto' }, sotto) : null),
     h('span', { class: 'scelta-spunta' }, icona('check', 14)));
 }
 
@@ -230,6 +238,10 @@ function passi() {
     obiettivo: {
       titolo: 'Qual è il tuo obiettivo?',
       corpo: () => gruppo(OBIETTIVI, () => r.obiettivo, (v) => { r.obiettivo = v; }, scelta, 'scelte', 'Obiettivo'),
+    },
+    focus: {
+      titolo: 'Su cosa vuoi puntare?',
+      corpo: () => gruppo(FOCUS, () => r.focus, (v) => { r.focus = v; }, scelta, 'scelte', 'Su cosa vuoi puntare'),
     },
     livello: {
       titolo: 'A che punto sei?',

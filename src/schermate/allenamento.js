@@ -11,11 +11,13 @@ import { posaAlTempo, posaAnteprima, durataSerie } from '../ritmo.js';
 import { creaDisegno, nuovoSvg, partiDi, sforzo, rapportoDi } from '../disegno.js';
 import { anima, ferma } from '../animazione.js';
 import { parla, silenzio, sblocca, impostaVoce, schermoAcceso } from '../voce.js';
+import { apriFinestra } from '../ui.js';
 import { FRASI } from '../frasi.js';
 import {
   CONTO, CODA, creaSeduta, corrente, iniziaSerie, partiSerie, fineSerie, giudica, saltaEsercizio, riprendi, chiudiSeduta, serieFatte,
+  puoDireIlPeso, usaPesoNoto,
 } from '../seduta.js';
-import { descriviCarico } from '../progressione.js';
+import { descriviCarico, leggiPesoNoto, perManubrio } from '../progressione.js';
 import {
   ritmoDellaSerie, statoSerie, eventiSerie, eventiConto, vistaConto, vistaRecupero, frasiPrepara, fraseRecupero, righePrepara,
   testoSerie, testoProssima, fermaSerie, esitoTermina, applicaChiusura, riepilogo, riepilogoAncoraValido,
@@ -111,6 +113,7 @@ export function mostra(radice, app) {
     t0: 0, pausa: false, pausaDa: 0, prima: -1, ta: 0,
     fig: null, figChiave: '', rapporto: 0, ultima: null,
     recFinito: false, terminaAlle: 0, timerTermina: 0, giroVoce: 0, toccoDa: 0,
+    finestraPeso: null,
   };
 
   const es = () => trovaEsercizio(corrente(c).esercizioId, catalogo);
@@ -129,6 +132,7 @@ export function mostra(radice, app) {
     S.vivo = false;
     ferma(passo);
     clearTimeout(S.timerTermina);
+    if (S.finestraPeso) S.finestraPeso.chiudi();
     if (!tieniVoce) { S.giroVoce++; silenzio(); }
     schermoAcceso(false);
     document.removeEventListener('visibilitychange', alCambioVisibilita);
@@ -191,10 +195,11 @@ export function mostra(radice, app) {
     el.legenda = h('ol', { class: 'legenda', 'aria-label': 'Le parti dell\'attrezzo, con i numeri del disegno' });
     el.legenda.hidden = true;
     el.comandi = h('div', { class: 'comandi' });
+    el.pesoNoto = h('div', { class: 'all-peso-noto' });
     el.pannello = h('div', { class: 'all-pannello' },
       h('div', { class: 'all-stato' }, el.fase, el.conta),
       h('div', { class: 'barra-tempo', 'aria-hidden': 'true' }, el.barra),
-      el.tacche, el.indicazione, el.righe, el.avviso, el.legenda, el.comandi);
+      el.tacche, el.indicazione, el.righe, el.pesoNoto, el.avviso, el.legenda, el.comandi);
     el.annuncio = h('p', { class: 'solo-lettura', 'aria-live': 'polite' });
     el.sezione = h('section', { class: 'allenamento', 'aria-label': 'Allenamento in corso' },
       h('header', { class: 'all-testa' }, el.termina, h('div', { class: 'all-titolo' }, el.esercizio, el.serie),
@@ -278,7 +283,8 @@ export function mostra(radice, app) {
 
   // ---------- Ingresso in una fase ----------
   // `auto`: passaggio non chiesto da un tocco (conto → serie, serie → domanda): il primo tocco di «Termina» resta valido.
-  function entra({ ripresa = false, prefisso = [], auto = false } = {}) {
+  // `dire`: frasi da dire in «Prepara l'attrezzo» al posto di quelle solite (dopo «So già il mio peso»).
+  function entra({ ripresa = false, prefisso = [], auto = false, dire = null } = {}) {
     if (!S.vivo) return;
     S.toccoDa = Date.now() + ATTESA_TOCCO;
     if (c.fase === 'fine') { concludi(prefisso); return; }
@@ -297,6 +303,7 @@ export function mostra(radice, app) {
     testo(el.conta, '');
     testo(el.indicazione, '');
     riempi(el.righe);
+    riempi(el.pesoNoto);
     riempi(el.tacche);
     el.avviso.hidden = c.fase !== 'prepara';
     el.barra.style.transform = 'scaleX(0)';
@@ -313,9 +320,10 @@ export function mostra(radice, app) {
       testo(el.fase, 'Prepara l\'attrezzo');
       testo(el.indicazione, 'Quando sei pronto, tocca «Inizia la serie».');
       riempi(el.righe, righePrepara(x, e).map((r) => h('li', null, r)));
+      if (puoDireIlPeso(c, catalogo)) riempi(el.pesoNoto, bottone('So già il mio peso', 'btn-testo btn-peso-noto', apriPesoNoto));
       riempi(el.comandi, bottone('Salta esercizio', 'btn-contorno', salta), bottone('Inizia la serie', 'btn-forte btn-avanti', inizia));
-      dici(...prefisso, ...frasiPrepara(x, FRASI));
-      testo(el.annuncio, `${nomeDi(x)}: prepara l'attrezzo.`);
+      dici(...prefisso, ...(dire ?? frasiPrepara(x, FRASI)));
+      testo(el.annuncio, dire ? `${nomeDi(x)}: si parte da ${descriviCarico(e, x.valore)}.` : `${nomeDi(x)}: prepara l'attrezzo.`);
     } else if (c.fase === 'conto' || c.fase === 'serie') {
       const d = datiSerie();
       figura(e.id, 'serie', 0, 0.75, true);
@@ -440,6 +448,51 @@ export function mostra(radice, app) {
     iniziaSerie(c);
     app.salva();
     entra();
+  }
+
+  // «So già il mio peso»: un foglio con il campo dei chili. Confermando, l'esercizio esce dalla prova
+  // e si resta in «Prepara l'attrezzo» con le serie normali.
+  function apriPesoNoto() {
+    if (S.finestraPeso || !puoDireIlPeso(c, catalogo)) return;
+    const x = corrente(c);
+    const e = es();
+    const errore = h('p', { class: 'acc-errore', role: 'alert' });
+    const campo = h('input', {
+      class: 'campo', id: 'peso-noto', type: 'text', inputmode: 'decimal', autocomplete: 'off', enterkeyhint: 'done',
+      placeholder: 'Per esempio 30', 'aria-describedby': 'peso-noto-aiuto',
+    });
+    const usa = () => {
+      if (!S.finestraPeso) return;
+      const r = leggiPesoNoto(campo.value, e, stato.profilo);
+      if (!r.ok) { riempi(errore, r.messaggio); campo.focus(); return; }
+      usaPesoNoto(c, stato, r.valore, { catalogo, adesso: new Date() });
+      const f = S.finestraPeso;
+      S.finestraPeso = null;
+      f.chiudi();
+      if (corrente(c) !== x || x.prova) return; // non applicato: la schermata resta com'era
+      app.salva();
+      entra({ dire: ['peso_noto'] });
+      if (r.nota) app.avviso(r.nota);
+    };
+    campo.addEventListener('keydown', (ev) => { if (ev.key === 'Enter') { ev.preventDefault(); usa(); } });
+    campo.addEventListener('input', () => riempi(errore));
+    const serie = `Poi farai le serie della scheda: ${x.slot.serie} da ${x.slot.repMin} ripetizioni${e.per_lato ? ' per lato' : ''}, senza serie di prova.`;
+    S.finestraPeso = apriFinestra({
+      titolo: 'So già il mio peso',
+      corpo: [
+        h('label', { class: 'campo-etichetta', for: 'peso-noto' },
+          perManubrio(e) ? `Quanti chili per manubrio usi per «${e.nome}»?` : `Quanti chili usi per «${e.nome}»?`),
+        campo,
+        errore,
+        h('p', { class: 'sottotitolo', id: 'peso-noto-aiuto' }, serie),
+      ],
+      azioni: [
+        h('button', { class: 'btn btn-secondario btn-blocco', type: 'button', onclick: () => S.finestraPeso?.chiudi() }, 'Annulla'),
+        h('button', { class: 'btn btn-primario btn-blocco', type: 'button', onclick: usa }, 'Usa questo peso'),
+      ],
+      alChiudere: () => { S.finestraPeso = null; S.toccoDa = Date.now() + ATTESA_TOCCO; },
+      attesaTocco: ATTESA_TOCCO,
+    });
   }
 
   function salta() {
