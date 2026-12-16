@@ -1,0 +1,8623 @@
+[
+  {
+    "id": "piegamenti-al-muro",
+    "nome": "Piegamenti al muro",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali"
+      ],
+      "secondari": [
+        "deltoidi anteriori",
+        "tricipiti"
+      ]
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Appoggia le mani al muro all'altezza delle spalle, poco più larghe di esse",
+      "Tieni il corpo in linea e piega i gomiti avvicinando il petto al muro",
+      "Spingi sul muro fino a stendere le braccia senza bloccare i gomiti"
+    ],
+    "errore": "Lasciar cadere il bacino o inarcare la schiena.",
+    "piu_facile": null,
+    "piu_difficile": "piegamenti-inclinati",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "piegamenti-inclinati",
+    "nome": "Piegamenti inclinati (mani rialzate)",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "sedia-o-rialzo"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali"
+      ],
+      "secondari": [
+        "deltoidi anteriori",
+        "tricipiti"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Appoggia le mani su un piano stabile e alto, come un divano fissato al muro, con il corpo in linea",
+      "Scendi con il petto verso il piano con i gomiti a circa 45 gradi dal busto",
+      "Spingi per risalire senza bloccare i gomiti"
+    ],
+    "errore": "Allargare i gomiti a 90 gradi rispetto al busto.",
+    "piu_facile": "piegamenti-al-muro",
+    "piu_difficile": "piegamenti-sulle-ginocchia",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "piegamenti-sulle-ginocchia",
+    "nome": "Piegamenti sulle ginocchia",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali"
+      ],
+      "secondari": [
+        "deltoidi anteriori",
+        "tricipiti"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 12
+    },
+    "esecuzione": [
+      "Appoggia ginocchia sul tappetino e mani poco più larghe delle spalle, corpo in linea dalle ginocchia alla testa",
+      "Scendi con il petto tenendo i gomiti a circa 45 gradi dal busto",
+      "Spingi sulle mani per tornare su senza bloccare i gomiti"
+    ],
+    "errore": "Piegare i fianchi indietro invece di tenere il corpo in linea.",
+    "piu_facile": "piegamenti-inclinati",
+    "piu_difficile": "piegamenti",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "piegamenti",
+    "nome": "Piegamenti sulle braccia",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali"
+      ],
+      "secondari": [
+        "deltoidi anteriori",
+        "tricipiti",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 15
+    },
+    "esecuzione": [
+      "Parti in appoggio sulle mani poco più larghe delle spalle, corpo in linea dalla testa ai talloni",
+      "Scendi con il petto controllando il movimento, gomiti a circa 45 gradi",
+      "Spingi per risalire mantenendo addome e glutei contratti"
+    ],
+    "errore": "Far cadere il bacino o scendere solo con la testa.",
+    "piu_facile": "piegamenti-sulle-ginocchia",
+    "piu_difficile": "piegamenti-declinati",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "piegamenti-declinati",
+    "nome": "Piegamenti declinati (piedi rialzati)",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "sedia-o-rialzo"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali",
+        "deltoidi anteriori"
+      ],
+      "secondari": [
+        "tricipiti",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 12
+    },
+    "esecuzione": [
+      "Appoggia i piedi su un rialzo stabile e le mani a terra, poco più larghe delle spalle",
+      "Scendi tenendo il corpo in linea e i gomiti a circa 45 gradi",
+      "Spingi per risalire senza inarcare la schiena"
+    ],
+    "errore": "Inarcare la zona lombare per compensare la fatica.",
+    "piu_facile": "piegamenti",
+    "piu_difficile": "piegamenti-arciere",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "piegamenti-diamante",
+    "nome": "Piegamenti a mani ravvicinate (diamante)",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "tricipiti"
+      ],
+      "secondari": [
+        "pettorali",
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 12
+    },
+    "esecuzione": [
+      "Metti le mani sotto il petto, vicine tra loro, con il corpo in linea",
+      "Scendi con i gomiti vicini al busto, controllando la discesa",
+      "Spingi per risalire senza bloccare i gomiti"
+    ],
+    "errore": "Far cedere i polsi o allargare i gomiti a ventaglio.",
+    "piu_facile": "piegamenti",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "piegamenti-arciere",
+    "nome": "Piegamenti arciere",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali"
+      ],
+      "secondari": [
+        "tricipiti",
+        "deltoidi anteriori",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 3,
+      "max": 8
+    },
+    "esecuzione": [
+      "Parti con le mani molto larghe e il corpo in linea",
+      "Scendi verso una mano mentre il braccio opposto resta disteso, il carico va soprattutto sul braccio che si piega",
+      "Spingi per risalire e alterna i lati"
+    ],
+    "errore": "Ruotare il bacino invece di scendere dritto verso la mano.",
+    "piu_facile": "piegamenti-declinati",
+    "piu_difficile": "piegamenti-esplosivi",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "piegamenti-esplosivi",
+    "nome": "Piegamenti esplosivi (stacco delle mani)",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali"
+      ],
+      "secondari": [
+        "tricipiti",
+        "deltoidi anteriori",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 0,
+      "b": 1,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 3,
+      "max": 8
+    },
+    "esecuzione": [
+      "Parti in appoggio sulle mani con il corpo in linea",
+      "Scendi con controllo e spingi con forza fino a staccare le mani dal pavimento",
+      "Riatterra con i gomiti leggermente piegati e riparti solo quando sei stabile"
+    ],
+    "errore": "Atterrare con i gomiti bloccati e i polsi rigidi.",
+    "piu_facile": "piegamenti-arciere",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "piegamenti-sugli-anelli",
+    "nome": "Piegamenti sugli anelli",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "anelli"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali"
+      ],
+      "secondari": [
+        "tricipiti",
+        "deltoidi anteriori",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 4,
+      "max": 10
+    },
+    "esecuzione": [
+      "Regola gli anelli bassi, afferrali e porta il corpo in linea",
+      "Scendi con i gomiti vicini al busto, controllando che gli anelli non si allarghino",
+      "Spingi per risalire tenendo gli anelli stabili"
+    ],
+    "errore": "Lasciare che gli anelli si aprano verso l'esterno scendendo.",
+    "piu_facile": "piegamenti-declinati",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "chest-press-alla-macchina",
+    "nome": "Chest press alla macchina",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali"
+      ],
+      "secondari": [
+        "tricipiti",
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Regola il sedile in modo che le impugnature siano all'altezza del petto",
+      "Spingi in avanti senza bloccare i gomiti, schiena appoggiata allo schienale",
+      "Torna indietro con controllo fermandoti prima che il peso appoggi"
+    ],
+    "errore": "Staccare la schiena dallo schienale o sollevare le spalle.",
+    "piu_facile": null,
+    "piu_difficile": "distensioni-con-manubri-su-panca",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 10
+    },
+    "per_lato": false
+  },
+  {
+    "id": "distensioni-con-manubri-su-panca",
+    "nome": "Panca piana con manubri",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "manubri",
+      "panca"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali"
+      ],
+      "secondari": [
+        "tricipiti",
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Sdraiati sulla panca con i piedi a terra e i manubri sopra il petto",
+      "Scendi con controllo finché i gomiti sono poco sotto il livello del petto",
+      "Spingi verso l'alto senza sbattere i manubri tra loro"
+    ],
+    "errore": "Scendere troppo con i gomiti molto larghi.",
+    "piu_facile": "chest-press-alla-macchina",
+    "piu_difficile": "panca-piana-con-bilanciere",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 4
+    },
+    "per_lato": false,
+    "perche": "Rinforza petto, spalle e braccia; con i manubri ogni lato lavora per conto suo."
+  },
+  {
+    "id": "panca-piana-con-bilanciere",
+    "nome": "Panca piana con bilanciere",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "bilanciere",
+      "panca",
+      "rack"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali"
+      ],
+      "secondari": [
+        "tricipiti",
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Sdraiati con occhi sotto la barra, piedi a terra, scapole ravvicinate e impugnatura poco più larga delle spalle",
+      "Scendi con controllo fino a sfiorare il petto",
+      "Spingi la barra verso l'alto restando stabile sulla panca"
+    ],
+    "errore": "Far rimbalzare la barra sul petto o staccare i glutei dalla panca.",
+    "piu_facile": "distensioni-con-manubri-su-panca",
+    "piu_difficile": "panca-inclinata-con-bilanciere",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 20
+    },
+    "per_lato": false
+  },
+  {
+    "id": "panca-inclinata-con-manubri",
+    "nome": "Panca inclinata con manubri",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "manubri",
+      "panca"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali",
+        "deltoidi anteriori"
+      ],
+      "secondari": [
+        "tricipiti"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Regola la panca a un'inclinazione moderata, circa 30 gradi",
+      "Scendi con controllo finché i gomiti sono poco sotto il livello delle spalle",
+      "Spingi verso l'alto avvicinando i manubri senza sbatterli"
+    ],
+    "errore": "Usare un'inclinazione troppo alta e caricare le spalle.",
+    "piu_facile": "distensioni-con-manubri-su-panca",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 4
+    },
+    "per_lato": false
+  },
+  {
+    "id": "panca-inclinata-con-bilanciere",
+    "nome": "Panca inclinata con bilanciere",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "palestra",
+    "attrezzi": [
+      "bilanciere",
+      "panca",
+      "rack"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali",
+        "deltoidi anteriori"
+      ],
+      "secondari": [
+        "tricipiti"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Imposta la panca a un'inclinazione moderata e scapole ravvicinate",
+      "Scendi con controllo verso la parte alta del petto",
+      "Spingi la barra verso l'alto restando stabile"
+    ],
+    "errore": "Far rimbalzare la barra sul petto o allargare troppo i gomiti.",
+    "piu_facile": "panca-piana-con-bilanciere",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 20
+    },
+    "per_lato": false
+  },
+  {
+    "id": "croci-con-manubri",
+    "nome": "Croci con manubri",
+    "schema": "spinta-orizzontale",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "manubri",
+      "panca"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali"
+      ],
+      "secondari": [
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Sdraiati sulla panca con i manubri sopra il petto, gomiti leggermente piegati",
+      "Apri le braccia ad arco finché senti un allungamento del petto, senza scendere troppo",
+      "Richiudi riportando i manubri sopra il petto lungo lo stesso arco"
+    ],
+    "errore": "Scendere troppo e trasformare il movimento in una distensione.",
+    "piu_facile": "pectoral-machine",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 2
+    },
+    "per_lato": false
+  },
+  {
+    "id": "croci-ai-cavi",
+    "nome": "Croci ai cavi",
+    "schema": "spinta-orizzontale",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "cavi"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali"
+      ],
+      "secondari": [
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Posizionati al centro dei cavi con un passo in avanti e il busto stabile",
+      "Porta le mani davanti al petto con gomiti leggermente piegati",
+      "Torna indietro lentamente fino a sentire l'allungamento del petto"
+    ],
+    "errore": "Spingere con le braccia invece di muoverle ad arco.",
+    "piu_facile": "pectoral-machine",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "cavi",
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "pectoral-machine",
+    "nome": "Pectoral machine (pec deck)",
+    "schema": "spinta-orizzontale",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali"
+      ],
+      "secondari": [
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Regola il sedile in modo che le impugnature siano all'altezza del petto",
+      "Avvicina le braccia davanti a te con i gomiti leggermente piegati",
+      "Torna indietro lentamente senza far appoggiare i pesi"
+    ],
+    "errore": "Sollevare le spalle verso le orecchie.",
+    "piu_facile": null,
+    "piu_difficile": "croci-ai-cavi",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "distensioni-con-elastico",
+    "nome": "Distensioni con elastico",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "elastico"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali"
+      ],
+      "secondari": [
+        "tricipiti",
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Fissa l'elastico dietro di te o passalo dietro la schiena, mani all'altezza del petto",
+      "Spingi in avanti fino a distendere le braccia senza bloccare i gomiti",
+      "Torna indietro lentamente senza lasciare lo scatto dell'elastico"
+    ],
+    "errore": "Lasciar scattare l'elastico indietro.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "elastico",
+      "attrezzo": "elastico",
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "floor-press-con-manubri",
+    "nome": "Floor press con manubri",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali",
+        "tricipiti"
+      ],
+      "secondari": [
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Sdraiati a terra con ginocchia piegate e i manubri sopra il petto",
+      "Scendi finché le parti posteriori delle braccia toccano delicatamente il pavimento",
+      "Spingi verso l'alto senza rimbalzare"
+    ],
+    "errore": "Far cadere i gomiti a terra con forza.",
+    "piu_facile": "distensioni-con-elastico",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 4
+    },
+    "per_lato": false
+  },
+  {
+    "id": "dip-alle-parallele",
+    "nome": "Dip alle parallele",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "parallele"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali",
+        "tricipiti"
+      ],
+      "secondari": [
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 5,
+      "max": 10
+    },
+    "esecuzione": [
+      "Sostieniti sulle parallele a braccia tese, spalle lontane dalle orecchie",
+      "Scendi con controllo piegando i gomiti, busto leggermente inclinato in avanti",
+      "Spingi per risalire senza bloccare i gomiti"
+    ],
+    "errore": "Scendere troppo in profondità caricando le spalle.",
+    "piu_facile": "piegamenti-declinati",
+    "piu_difficile": "dip-con-sovraccarico",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "dip-con-sovraccarico",
+    "nome": "Dip alle parallele con sovraccarico",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "palestra",
+    "attrezzi": [
+      "parallele"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali",
+        "tricipiti"
+      ],
+      "secondari": [
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 4,
+      "max": 8
+    },
+    "esecuzione": [
+      "Applica un sovraccarico con cintura e assicurati che sia ben fissato",
+      "Scendi con controllo mantenendo spalle stabili e lontane dalle orecchie",
+      "Spingi per risalire senza oscillare"
+    ],
+    "errore": "Aumentare il carico troppo in fretta sacrificando la profondità controllata.",
+    "piu_facile": "dip-alle-parallele",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "zavorra",
+      "partenza": 2.5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "dip-agli-anelli",
+    "nome": "Dip agli anelli",
+    "schema": "spinta-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "anelli"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali",
+        "tricipiti"
+      ],
+      "secondari": [
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 3,
+      "max": 8
+    },
+    "esecuzione": [
+      "Sostieniti sugli anelli a braccia tese, anelli vicini al corpo",
+      "Scendi con controllo mantenendo gli anelli stabili e vicini al busto",
+      "Spingi per risalire senza far allargare gli anelli"
+    ],
+    "errore": "Lasciar ruotare le mani verso l'esterno perdendo stabilità.",
+    "piu_facile": "dip-alle-parallele",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "pike-push-up",
+    "nome": "Pike push-up (piegamenti a V)",
+    "schema": "spinta-verticale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi anteriori"
+      ],
+      "secondari": [
+        "tricipiti",
+        "pettorali"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 12
+    },
+    "esecuzione": [
+      "Parti con fianchi alti e corpo a V rovesciata, mani poco più larghe delle spalle",
+      "Piega i gomiti portando la testa tra le mani, senza scendere di fronte",
+      "Spingi per risalire mantenendo i fianchi alti"
+    ],
+    "errore": "Scendere in avanti come in un piegamento normale.",
+    "piu_facile": null,
+    "piu_difficile": "pike-push-up-piedi-rialzati",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "pike-push-up-piedi-rialzati",
+    "nome": "Pike push-up con piedi rialzati",
+    "schema": "spinta-verticale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "casa",
+    "attrezzi": [
+      "sedia-o-rialzo"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi anteriori"
+      ],
+      "secondari": [
+        "tricipiti",
+        "pettorali",
+        "trapezio"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito",
+      "collo"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 4,
+      "max": 10
+    },
+    "esecuzione": [
+      "Appoggia i piedi su un rialzo stabile e porta il corpo a V rovesciata",
+      "Piega i gomiti portando la testa tra le mani con controllo",
+      "Spingi per risalire mantenendo i fianchi alti"
+    ],
+    "errore": "Scendere troppo veloci, caricando la testa e il collo.",
+    "piu_facile": "pike-push-up",
+    "piu_difficile": "piegamenti-in-verticale-al-muro",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "piegamenti-in-verticale-al-muro",
+    "nome": "Piegamenti in verticale al muro",
+    "schema": "spinta-verticale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi anteriori"
+      ],
+      "secondari": [
+        "tricipiti",
+        "trapezio"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito",
+      "collo"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 2,
+      "max": 6
+    },
+    "esecuzione": [
+      "Entra in verticale con il petto verso il muro e il corpo allineato",
+      "Scendi lentamente con la testa tra le mani, controllando l'equilibrio",
+      "Spingi per risalire con le braccia ben allineate"
+    ],
+    "errore": "Scendere senza controllo per mancanza di forza o di abitudine alla posizione.",
+    "piu_facile": "pike-push-up-piedi-rialzati",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "verticale-al-muro",
+    "nome": "Verticale al muro (tenuta)",
+    "schema": "spinta-verticale",
+    "tipo": "tenuta",
+    "livello": "esperto",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi anteriori"
+      ],
+      "secondari": [
+        "tricipiti",
+        "trapezio",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito",
+      "collo"
+    ],
+    "ritmo": {
+      "tenuta": 20
+    },
+    "ripetizioni": {
+      "secondi": 20
+    },
+    "esecuzione": [
+      "Posiziona le mani a circa 15-20 cm dal muro e porta i piedi sul muro, corpo in linea",
+      "Spingi forte nel pavimento allontanando le spalle dalle orecchie",
+      "Tieni addome e glutei contratti e scendi quando senti cedere i polsi o le spalle"
+    ],
+    "errore": "Inarcare la schiena e lasciare le costole aperte.",
+    "piu_facile": "pike-push-up-piedi-rialzati",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "tenuta",
+      "attrezzo": null,
+      "partenza": 15
+    },
+    "per_lato": false
+  },
+  {
+    "id": "shoulder-press-alla-macchina",
+    "nome": "Shoulder press alla macchina",
+    "schema": "spinta-verticale",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi anteriori"
+      ],
+      "secondari": [
+        "deltoidi laterali",
+        "tricipiti"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Regola il sedile così che le impugnature siano all'altezza delle spalle",
+      "Spingi in alto senza bloccare i gomiti, schiena appoggiata",
+      "Scendi lentamente fino al punto di partenza"
+    ],
+    "errore": "Inarcare la schiena e spingere il bacino in avanti.",
+    "piu_facile": null,
+    "piu_difficile": "press-con-manubri-da-seduto",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 10
+    },
+    "per_lato": false
+  },
+  {
+    "id": "press-con-elastico",
+    "nome": "Lento avanti con elastico",
+    "schema": "spinta-verticale",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "elastico"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi anteriori"
+      ],
+      "secondari": [
+        "deltoidi laterali",
+        "tricipiti"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Fissa l'elastico sotto i piedi e porta le mani all'altezza delle spalle",
+      "Spingi verso l'alto senza inarcare la schiena",
+      "Scendi lentamente controllando la tensione dell'elastico"
+    ],
+    "errore": "Inarcare la zona lombare per aiutarsi.",
+    "piu_facile": null,
+    "piu_difficile": "press-con-manubri-da-seduto",
+    "carico": {
+      "tipo": "elastico",
+      "attrezzo": "elastico",
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "press-con-manubri-da-seduto",
+    "nome": "Lento avanti con manubri da seduto",
+    "schema": "spinta-verticale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "manubri",
+      "panca"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi anteriori"
+      ],
+      "secondari": [
+        "deltoidi laterali",
+        "tricipiti"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Siediti con la schiena ben appoggiata e i manubri all'altezza delle spalle",
+      "Spingi verso l'alto avvicinando i manubri senza sbatterli",
+      "Scendi lentamente fino all'altezza delle spalle"
+    ],
+    "errore": "Spingere i manubri troppo in avanti inarcando la schiena.",
+    "piu_facile": "shoulder-press-alla-macchina",
+    "piu_difficile": "military-press-con-bilanciere",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 4
+    },
+    "per_lato": false
+  },
+  {
+    "id": "arnold-press",
+    "nome": "Arnold press",
+    "schema": "spinta-verticale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "manubri",
+      "panca"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi anteriori"
+      ],
+      "secondari": [
+        "deltoidi laterali",
+        "tricipiti"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Parti con i manubri davanti al petto, palmi verso di te",
+      "Spingi verso l'alto ruotando i palmi in avanti durante la salita",
+      "Torna indietro ruotando i palmi verso di te con controllo"
+    ],
+    "errore": "Usare troppo carico e perdere il controllo della rotazione.",
+    "piu_facile": "press-con-manubri-da-seduto",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 4
+    },
+    "per_lato": false
+  },
+  {
+    "id": "military-press-con-bilanciere",
+    "nome": "Lento avanti con bilanciere in piedi",
+    "schema": "spinta-verticale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "bilanciere",
+      "rack"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi anteriori"
+      ],
+      "secondari": [
+        "deltoidi laterali",
+        "tricipiti",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Impugna il bilanciere poco più largo delle spalle, appoggiato sulla parte alta del petto",
+      "Contrai addome e glutei e spingi la barra sopra la testa, spostando leggermente la testa indietro",
+      "Scendi con controllo riportando la barra davanti al petto"
+    ],
+    "errore": "Inarcare la zona lombare spingendo la barra in avanti.",
+    "piu_facile": "press-con-manubri-da-seduto",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 20
+    },
+    "per_lato": false
+  },
+  {
+    "id": "kettlebell-press",
+    "nome": "Lento avanti con kettlebell",
+    "schema": "spinta-verticale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "kettlebell"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi anteriori"
+      ],
+      "secondari": [
+        "deltoidi laterali",
+        "tricipiti",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Porta la kettlebell all'altezza della spalla con il polso dritto",
+      "Spingi verso l'alto tenendo addome e glutei contratti",
+      "Scendi con controllo riportando la kettlebell alla spalla"
+    ],
+    "errore": "Inarcare la schiena o lasciar cadere il polso.",
+    "piu_facile": "press-con-elastico",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "kettlebell",
+      "partenza": 8
+    },
+    "per_lato": true
+  },
+  {
+    "id": "retrazioni-scapolari",
+    "nome": "Retrazioni scapolari a pancia in giù",
+    "schema": "tirata-orizzontale",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "romboidi"
+      ],
+      "secondari": [
+        "trapezio",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Sdraiati a pancia in giù con le braccia lungo i fianchi",
+      "Avvicina le scapole tra loro e solleva appena le mani dal pavimento",
+      "Torna indietro lentamente senza sollevare il collo"
+    ],
+    "errore": "Sollevare il petto e inarcare la schiena.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "rematore-con-elastico",
+    "nome": "Rematore con elastico",
+    "schema": "tirata-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "elastico"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "romboidi",
+        "bicipiti",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Fissa l'elastico davanti a te all'altezza del petto e siediti o stai in piedi con la schiena dritta",
+      "Tira le mani verso le costole avvicinando le scapole",
+      "Torna indietro lentamente senza perdere la tensione"
+    ],
+    "errore": "Tirare con le spalle verso le orecchie.",
+    "piu_facile": null,
+    "piu_difficile": "rematore-con-manubrio-a-un-braccio",
+    "carico": {
+      "tipo": "elastico",
+      "attrezzo": "elastico",
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "rematore-con-manubrio-a-un-braccio",
+    "nome": "Rematore con manubrio a un braccio",
+    "schema": "tirata-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "entrambi",
+    "attrezzi": [
+      "manubri",
+      "panca"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "romboidi",
+        "bicipiti",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Appoggia ginocchio e mano su una panca con la schiena dritta",
+      "Tira il manubrio verso l'anca portando il gomito indietro",
+      "Torna giù lentamente senza ruotare il busto"
+    ],
+    "errore": "Ruotare il busto per sollevare il peso.",
+    "piu_facile": "rematore-con-elastico",
+    "piu_difficile": "rematore-con-manubri-busto-flesso",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 4
+    },
+    "per_lato": true
+  },
+  {
+    "id": "pulley-basso",
+    "nome": "Pulley basso (rematore ai cavi da seduto)",
+    "schema": "tirata-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "cavi"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "romboidi",
+        "bicipiti",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Siediti con i piedi sugli appoggi e la schiena dritta",
+      "Tira l'impugnatura verso l'addome avvicinando le scapole",
+      "Torna avanti lentamente senza arrotondare la schiena"
+    ],
+    "errore": "Dondolare avanti e indietro con il busto.",
+    "piu_facile": null,
+    "piu_difficile": "rematore-con-bilanciere",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "cavi",
+      "partenza": 10
+    },
+    "per_lato": false
+  },
+  {
+    "id": "rematore-alla-macchina",
+    "nome": "Rematore alla macchina",
+    "schema": "tirata-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "romboidi",
+        "bicipiti",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Regola il sedile e appoggia il petto sul supporto",
+      "Tira le impugnature verso di te avvicinando le scapole",
+      "Torna avanti lentamente senza staccare il petto"
+    ],
+    "errore": "Tirare con le braccia senza coinvolgere la schiena.",
+    "piu_facile": null,
+    "piu_difficile": "rematore-t-bar",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 10
+    },
+    "per_lato": false
+  },
+  {
+    "id": "rematore-con-manubri-busto-flesso",
+    "nome": "Rematore con manubri a busto flesso",
+    "schema": "tirata-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "romboidi",
+        "bicipiti",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Piega il busto in avanti con schiena dritta e ginocchia leggermente piegate",
+      "Tira i manubri verso l'addome portando i gomiti indietro",
+      "Torna giù lentamente mantenendo la posizione del busto"
+    ],
+    "errore": "Arrotondare la schiena o usare lo slancio.",
+    "piu_facile": "rematore-con-manubrio-a-un-braccio",
+    "piu_difficile": "rematore-con-bilanciere",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 4
+    },
+    "per_lato": false
+  },
+  {
+    "id": "rematore-con-bilanciere",
+    "nome": "Rematore con bilanciere",
+    "schema": "tirata-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "bilanciere"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "romboidi",
+        "bicipiti",
+        "deltoidi posteriori",
+        "lombari"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Piega il busto in avanti con schiena dritta e ginocchia leggermente piegate",
+      "Tira la barra verso l'addome portando i gomiti indietro",
+      "Torna giù lentamente mantenendo il busto fermo"
+    ],
+    "errore": "Usare lo slancio del busto per sollevare la barra.",
+    "piu_facile": "rematore-con-manubri-busto-flesso",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 20
+    },
+    "per_lato": false
+  },
+  {
+    "id": "rematore-t-bar",
+    "nome": "Rematore al T-bar",
+    "schema": "tirata-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "romboidi",
+        "bicipiti",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Posizionati sul supporto con il petto appoggiato o con il busto flesso e schiena dritta",
+      "Tira le impugnature verso il petto portando i gomiti indietro",
+      "Torna avanti lentamente mantenendo la schiena ferma"
+    ],
+    "errore": "Usare la schiena per dare slancio.",
+    "piu_facile": "rematore-alla-macchina",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 10
+    },
+    "per_lato": false
+  },
+  {
+    "id": "face-pull",
+    "nome": "Face pull ai cavi",
+    "schema": "tirata-orizzontale",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "cavi"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi posteriori"
+      ],
+      "secondari": [
+        "romboidi",
+        "trapezio",
+        "bicipiti"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 12,
+      "max": 15
+    },
+    "esecuzione": [
+      "Imposta la corda all'altezza del viso e fai un passo indietro",
+      "Tira la corda verso il viso aprendo i gomiti all'esterno",
+      "Torna avanti lentamente mantenendo la tensione"
+    ],
+    "errore": "Usare troppo peso e inarcare la schiena.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "cavi",
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "trazioni-australiane",
+    "nome": "Trazioni australiane (rematore inverso)",
+    "schema": "tirata-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "romboidi",
+        "bicipiti",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 12
+    },
+    "esecuzione": [
+      "Sdraiati sotto una sbarra bassa e stabile, afferrala con corpo in linea",
+      "Tira il petto verso la sbarra mantenendo il corpo dritto",
+      "Scendi lentamente a braccia quasi tese"
+    ],
+    "errore": "Piegare i fianchi invece di tenere il corpo in linea.",
+    "piu_facile": "rematore-con-elastico",
+    "piu_difficile": "rematore-agli-anelli",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "rematore-agli-anelli",
+    "nome": "Rematore agli anelli",
+    "schema": "tirata-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "anelli"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "romboidi",
+        "bicipiti",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 12
+    },
+    "esecuzione": [
+      "Regola gli anelli a un'altezza comoda e inclinati indietro con il corpo in linea",
+      "Tira il petto verso gli anelli portando i gomiti vicino al busto",
+      "Scendi lentamente mantenendo il corpo in linea"
+    ],
+    "errore": "Lasciar cadere il bacino durante la tirata.",
+    "piu_facile": "trazioni-australiane",
+    "piu_difficile": "australiane-piedi-rialzati",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "australiane-piedi-rialzati",
+    "nome": "Trazioni australiane con piedi rialzati",
+    "schema": "tirata-orizzontale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni",
+      "sedia-o-rialzo"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "romboidi",
+        "bicipiti",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Poggia i piedi su un rialzo stabile e afferra la sbarra bassa",
+      "Tira il petto verso la sbarra con il corpo in linea",
+      "Scendi lentamente a braccia quasi tese"
+    ],
+    "errore": "Lasciar cadere il bacino o accorciare l'escursione.",
+    "piu_facile": "rematore-agli-anelli",
+    "piu_difficile": "tuck-front-lever",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "tuck-front-lever",
+    "nome": "Tuck front lever",
+    "schema": "tirata-orizzontale",
+    "tipo": "tenuta",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "addominali",
+        "romboidi",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito",
+      "schiena"
+    ],
+    "ritmo": {
+      "tenuta": 10
+    },
+    "ripetizioni": {
+      "secondi": 10
+    },
+    "esecuzione": [
+      "Appenditi alla sbarra e porta le ginocchia al petto tenendo la schiena in linea",
+      "Solleva il bacino e porta il busto parallelo al pavimento mantenendo le scapole attive",
+      "Tieni la posizione, le braccia tese"
+    ],
+    "errore": "Piegare i gomiti o far cadere i fianchi.",
+    "piu_facile": "australiane-piedi-rialzati",
+    "piu_difficile": "advanced-tuck-front-lever",
+    "carico": {
+      "tipo": "tenuta",
+      "attrezzo": null,
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "advanced-tuck-front-lever",
+    "nome": "Advanced tuck front lever",
+    "schema": "tirata-orizzontale",
+    "tipo": "tenuta",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "addominali",
+        "romboidi",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito",
+      "schiena"
+    ],
+    "ritmo": {
+      "tenuta": 8
+    },
+    "ripetizioni": {
+      "secondi": 8
+    },
+    "esecuzione": [
+      "Appenditi alla sbarra e porta il busto parallelo al pavimento",
+      "Apri leggermente l'angolo tra cosce e busto, schiena ben piatta",
+      "Tieni la posizione con le braccia tese e le scapole attive"
+    ],
+    "errore": "Inarcare la schiena o piegare i gomiti per compensare.",
+    "piu_facile": "tuck-front-lever",
+    "piu_difficile": "front-lever",
+    "carico": {
+      "tipo": "tenuta",
+      "attrezzo": null,
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "front-lever",
+    "nome": "Front lever",
+    "schema": "tirata-orizzontale",
+    "tipo": "tenuta",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "addominali",
+        "romboidi",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito",
+      "schiena"
+    ],
+    "ritmo": {
+      "tenuta": 5
+    },
+    "ripetizioni": {
+      "secondi": 5
+    },
+    "esecuzione": [
+      "Appenditi alla sbarra e porta tutto il corpo teso parallelo al pavimento",
+      "Tieni braccia tese, scapole attive e addome contratto",
+      "Scendi con controllo quando il corpo perde l'allineamento"
+    ],
+    "errore": "Piegare i fianchi o i gomiti per restare in posizione.",
+    "piu_facile": "advanced-tuck-front-lever",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "tenuta",
+      "attrezzo": null,
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "appesa-alla-sbarra",
+    "nome": "Appesa alla sbarra",
+    "schema": "tirata-verticale",
+    "tipo": "tenuta",
+    "livello": "principiante",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "avambracci"
+      ],
+      "secondari": [
+        "dorsali",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "tenuta": 20
+    },
+    "ripetizioni": {
+      "secondi": 20
+    },
+    "esecuzione": [
+      "Afferra la sbarra a mani poco più larghe delle spalle, a braccia tese",
+      "Tieni le spalle attive, lontane dalle orecchie, e il corpo fermo",
+      "Scendi con controllo quando la presa cede"
+    ],
+    "errore": "Lasciarsi andare con le spalle verso le orecchie.",
+    "piu_facile": null,
+    "piu_difficile": "scapular-pull",
+    "carico": {
+      "tipo": "tenuta",
+      "attrezzo": null,
+      "partenza": 15
+    },
+    "per_lato": false
+  },
+  {
+    "id": "scapular-pull",
+    "nome": "Scapular pull (scapole alla sbarra)",
+    "schema": "tirata-verticale",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali",
+        "trapezio"
+      ],
+      "secondari": [
+        "avambracci",
+        "romboidi"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Appenditi alla sbarra a braccia tese",
+      "Abbassa le scapole portando il corpo leggermente su senza piegare i gomiti",
+      "Torna lentamente alla posizione di partenza"
+    ],
+    "errore": "Piegare i gomiti invece di muovere solo le scapole.",
+    "piu_facile": "appesa-alla-sbarra",
+    "piu_difficile": "trazioni-assistite-con-elastico",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "lat-machine",
+    "nome": "Lat machine",
+    "schema": "tirata-verticale",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "bicipiti",
+        "romboidi",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Siediti con le cosce bloccate e afferra la barra a presa poco più larga delle spalle",
+      "Tira la barra verso la parte alta del petto portando i gomiti in basso e indietro",
+      "Torna su lentamente fino a braccia tese"
+    ],
+    "errore": "Tirare la barra dietro la nuca o dondolare con il busto.",
+    "piu_facile": null,
+    "piu_difficile": "trazioni-assistite-con-elastico",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 10
+    },
+    "per_lato": false,
+    "perche": "Rinforza schiena e braccia: aiuta a tenere le spalle al loro posto e prepara alle trazioni."
+  },
+  {
+    "id": "lat-machine-presa-neutra",
+    "nome": "Lat machine presa neutra (triangolo)",
+    "schema": "tirata-verticale",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "bicipiti",
+        "romboidi",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Siediti con le cosce bloccate e afferra l'impugnatura neutra a triangolo",
+      "Tira verso il petto portando i gomiti vicino al busto",
+      "Torna su lentamente a braccia tese"
+    ],
+    "errore": "Piegarsi all'indietro per aiutarsi.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 10
+    },
+    "per_lato": false
+  },
+  {
+    "id": "tirate-con-elastico-dall-alto",
+    "nome": "Tirate con elastico dall'alto",
+    "schema": "tirata-verticale",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "elastico"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "bicipiti",
+        "romboidi"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Fissa l'elastico in alto, inginocchiati o siediti con la schiena dritta",
+      "Tira le mani verso il petto portando i gomiti in basso",
+      "Torna su lentamente senza perdere tensione"
+    ],
+    "errore": "Tirare con il collo e le spalle sollevate.",
+    "piu_facile": null,
+    "piu_difficile": "lat-machine",
+    "carico": {
+      "tipo": "elastico",
+      "attrezzo": "elastico",
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "trazioni-assistite-con-elastico",
+    "nome": "Trazioni assistite con elastico",
+    "schema": "tirata-verticale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni",
+      "elastico"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "bicipiti",
+        "romboidi",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 4,
+      "max": 8
+    },
+    "esecuzione": [
+      "Fissa l'elastico alla sbarra e appoggia un piede o un ginocchio nell'anello",
+      "Tira il petto verso la sbarra portando i gomiti in basso",
+      "Scendi lentamente fino a braccia tese"
+    ],
+    "errore": "Usare l'elastico come molla rimbalzando in basso.",
+    "piu_facile": "scapular-pull",
+    "piu_difficile": "trazioni-negative",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "trazioni-negative",
+    "nome": "Trazioni negative (discesa controllata)",
+    "schema": "tirata-verticale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni",
+      "sedia-o-rialzo"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "bicipiti",
+        "romboidi",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 4,
+      "pa": 1,
+      "b": 0,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 3,
+      "max": 6
+    },
+    "esecuzione": [
+      "Sali sulla sbarra con un rialzo o un salto fino al mento oltre la sbarra",
+      "Scendi lentamente per circa 4 secondi fino a braccia tese",
+      "Riposa un attimo e ripeti"
+    ],
+    "errore": "Scendere di colpo in modo incontrollato.",
+    "piu_facile": "trazioni-assistite-con-elastico",
+    "piu_difficile": "trazioni-presa-prona",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "trazioni-presa-prona",
+    "nome": "Trazioni alla sbarra (presa prona)",
+    "schema": "tirata-verticale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "bicipiti",
+        "romboidi",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 3,
+      "max": 8
+    },
+    "esecuzione": [
+      "Afferra la sbarra a presa prona, poco più larga delle spalle, a braccia tese",
+      "Tira il petto verso la sbarra portando i gomiti in basso e indietro",
+      "Scendi lentamente fino a braccia tese"
+    ],
+    "errore": "Usare lo slancio delle gambe o accorciare l'escursione.",
+    "piu_facile": "trazioni-negative",
+    "piu_difficile": "trazioni-larghe",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "trazioni-presa-supina",
+    "nome": "Trazioni a presa supina (chin-up)",
+    "schema": "tirata-verticale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali",
+        "bicipiti"
+      ],
+      "secondari": [
+        "romboidi",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 3,
+      "max": 8
+    },
+    "esecuzione": [
+      "Afferra la sbarra con i palmi verso di te, mani alla larghezza delle spalle",
+      "Tira il mento sopra la sbarra con i gomiti vicini al busto",
+      "Scendi lentamente fino a braccia tese"
+    ],
+    "errore": "Piegare le gambe per darsi slancio.",
+    "piu_facile": "trazioni-negative",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "trazioni-presa-neutra",
+    "nome": "Trazioni a presa neutra",
+    "schema": "tirata-verticale",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "bicipiti",
+        "romboidi",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 3,
+      "max": 8
+    },
+    "esecuzione": [
+      "Afferra le maniglie con i palmi uno di fronte all'altro",
+      "Tira il petto verso la sbarra con i gomiti vicini al busto",
+      "Scendi lentamente fino a braccia tese"
+    ],
+    "errore": "Oscillare con il corpo.",
+    "piu_facile": "trazioni-negative",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "pulldown-braccia-tese",
+    "nome": "Pulldown a braccia tese ai cavi",
+    "schema": "tirata-verticale",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "cavi"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "tricipiti",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "In piedi davanti al cavo alto, afferra la barra a braccia tese con busto leggermente inclinato",
+      "Porta la barra verso le cosce mantenendo le braccia quasi tese",
+      "Torna su lentamente fino all'altezza degli occhi"
+    ],
+    "errore": "Piegare i gomiti trasformandolo in un tricipiti.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "cavi",
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "trazioni-larghe",
+    "nome": "Trazioni a presa larga",
+    "schema": "tirata-verticale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "bicipiti",
+        "romboidi",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 3,
+      "max": 8
+    },
+    "esecuzione": [
+      "Afferra la sbarra a presa prona molto più larga delle spalle",
+      "Tira il petto verso la sbarra portando i gomiti verso i fianchi",
+      "Scendi lentamente fino a braccia tese"
+    ],
+    "errore": "Accorciare l'escursione per compensare.",
+    "piu_facile": "trazioni-presa-prona",
+    "piu_difficile": "trazioni-esplosive",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "trazioni-archer",
+    "nome": "Trazioni arciere",
+    "schema": "tirata-verticale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "bicipiti",
+        "romboidi",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 2,
+      "max": 6
+    },
+    "esecuzione": [
+      "Afferra la sbarra a presa larga",
+      "Tira il petto verso una mano mentre l'altro braccio rimane disteso",
+      "Scendi lentamente e alterna i lati"
+    ],
+    "errore": "Piegare entrambe le braccia allo stesso modo.",
+    "piu_facile": "trazioni-larghe",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "trazioni-esplosive",
+    "nome": "Trazioni esplosive (petto alla sbarra)",
+    "schema": "tirata-verticale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "bicipiti",
+        "romboidi",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 1,
+      "pa": 0,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 3,
+      "max": 6
+    },
+    "esecuzione": [
+      "Afferra la sbarra a presa prona",
+      "Tira con forza portando il petto il più vicino possibile alla sbarra",
+      "Scendi lentamente in modo controllato"
+    ],
+    "errore": "Dondolare con il corpo invece di tirare in verticale.",
+    "piu_facile": "trazioni-larghe",
+    "piu_difficile": "muscle-up",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "muscle-up",
+    "nome": "Muscle up alla sbarra",
+    "schema": "tirata-verticale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "pettorali",
+        "tricipiti",
+        "bicipiti"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 1,
+      "pa": 0,
+      "b": 2,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 1,
+      "max": 5
+    },
+    "esecuzione": [
+      "Afferra la sbarra con presa a falsa presa e tira esplosivamente il petto verso la sbarra",
+      "Porta il busto sopra la sbarra con una rapida transizione dei gomiti",
+      "Distendi le braccia per arrivare in appoggio sopra la sbarra e scendi con controllo"
+    ],
+    "errore": "Dondolare in modo eccessivo o saltare la transizione senza abbastanza forza di spinta.",
+    "piu_facile": "trazioni-esplosive",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "trazioni-con-sovraccarico",
+    "nome": "Trazioni con sovraccarico",
+    "schema": "tirata-verticale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "palestra",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "bicipiti",
+        "romboidi",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 3,
+      "max": 6
+    },
+    "esecuzione": [
+      "Applica un sovraccarico con cintura e afferra la sbarra a braccia tese",
+      "Tira il petto verso la sbarra senza oscillare",
+      "Scendi lentamente fino a braccia tese"
+    ],
+    "errore": "Aggiungere troppo carico perdendo l'ampiezza del movimento.",
+    "piu_facile": "trazioni-presa-prona",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "zavorra",
+      "partenza": 2.5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "l-sit-pull-up",
+    "nome": "Trazioni con gambe in L (L-sit pull-up)",
+    "schema": "tirata-verticale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "addominali",
+        "bicipiti",
+        "flessori dell'anca"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 2,
+      "max": 6
+    },
+    "esecuzione": [
+      "Appenditi alla sbarra con le gambe tese e sollevate davanti a te",
+      "Tira il petto verso la sbarra mantenendo la posizione a L",
+      "Scendi lentamente senza abbassare le gambe"
+    ],
+    "errore": "Perdere la posizione a L durante la tirata.",
+    "piu_facile": "trazioni-presa-prona",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "trazioni-agli-anelli",
+    "nome": "Trazioni agli anelli",
+    "schema": "tirata-verticale",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "anelli"
+    ],
+    "muscoli": {
+      "principali": [
+        "dorsali"
+      ],
+      "secondari": [
+        "bicipiti",
+        "romboidi",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 3,
+      "max": 8
+    },
+    "esecuzione": [
+      "Afferra gli anelli a braccia tese, mani all'altezza delle spalle",
+      "Tira il petto verso gli anelli portando i gomiti vicini al busto",
+      "Scendi lentamente mantenendo gli anelli stabili"
+    ],
+    "errore": "Lasciare che gli anelli si aprano verso l'esterno.",
+    "piu_facile": "trazioni-presa-prona",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "squat-alla-sedia",
+    "nome": "Squat alla sedia",
+    "schema": "gambe-squat",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "sedia-o-rialzo"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Stai davanti a una sedia stabile con i piedi alla larghezza delle spalle",
+      "Scendi spingendo i fianchi indietro fino a sfiorare la sedia con i glutei",
+      "Spingi sui piedi per tornare in piedi senza lasciarti cadere sulla sedia"
+    ],
+    "errore": "Lasciarsi cadere sulla sedia invece di controllare la discesa.",
+    "piu_facile": null,
+    "piu_difficile": "squat-a-corpo-libero",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "squat-a-corpo-libero",
+    "nome": "Squat a corpo libero",
+    "schema": "gambe-squat",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "addominali",
+        "lombari"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 15
+    },
+    "esecuzione": [
+      "Stai con i piedi alla larghezza delle spalle e punte leggermente aperte",
+      "Scendi spingendo i fianchi indietro, con le ginocchia nella direzione dei piedi",
+      "Spingi sui piedi per tornare in piedi"
+    ],
+    "errore": "Far cadere le ginocchia verso l'interno.",
+    "piu_facile": "squat-alla-sedia",
+    "piu_difficile": "goblet-squat",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false,
+    "perche": "Rinforza gambe e glutei con il gesto di tutti i giorni: alzarti da una sedia, salire le scale."
+  },
+  {
+    "id": "wall-sit",
+    "nome": "Squat isometrico al muro",
+    "schema": "gambe-squat",
+    "tipo": "tenuta",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti"
+      ],
+      "secondari": [
+        "glutei",
+        "polpacci"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "tenuta": 20
+    },
+    "ripetizioni": {
+      "secondi": 20
+    },
+    "esecuzione": [
+      "Appoggia la schiena al muro e scendi finché le cosce sono quasi parallele al pavimento",
+      "Tieni i piedi sotto le ginocchia e il peso sui talloni",
+      "Resta fermo e respira normalmente"
+    ],
+    "errore": "Scendere troppo poco o spingere le mani sulle cosce.",
+    "piu_facile": "squat-alla-sedia",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "tenuta",
+      "attrezzo": null,
+      "partenza": 15
+    },
+    "per_lato": false
+  },
+  {
+    "id": "goblet-squat",
+    "nome": "Goblet squat",
+    "schema": "gambe-squat",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "entrambi",
+    "attrezzi": [
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "addominali",
+        "femorali"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Tieni il peso davanti al petto con i gomiti verso il basso",
+      "Scendi spingendo i fianchi indietro mantenendo il busto alto",
+      "Spingi sui piedi per tornare in piedi"
+    ],
+    "errore": "Far cadere il busto in avanti.",
+    "piu_facile": "squat-a-corpo-libero",
+    "piu_difficile": "back-squat-con-bilanciere",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 4
+    },
+    "per_lato": false
+  },
+  {
+    "id": "leg-press",
+    "nome": "Leg press",
+    "schema": "gambe-squat",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "adduttori"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Siediti con la schiena e il bacino ben appoggiati e i piedi alla larghezza delle spalle",
+      "Scendi piegando le ginocchia senza staccare il bacino dal sedile",
+      "Spingi con tutto il piede senza bloccare le ginocchia in alto"
+    ],
+    "errore": "Staccare il bacino dal sedile in basso.",
+    "piu_facile": null,
+    "piu_difficile": "hack-squat",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 10
+    },
+    "per_lato": false
+  },
+  {
+    "id": "leg-extension",
+    "nome": "Leg extension",
+    "schema": "gambe-squat",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti"
+      ],
+      "secondari": []
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Siediti con la schiena appoggiata e il cuscino all'altezza delle caviglie",
+      "Estendi le ginocchia fino a distendere le gambe senza scattare",
+      "Torna indietro lentamente"
+    ],
+    "errore": "Usare lo slancio per spingere in alto.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "squat-sumo-con-manubrio",
+    "nome": "Squat sumo con manubrio",
+    "schema": "gambe-squat",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "adduttori",
+        "femorali"
+      ]
+    },
+    "zone": [
+      "ginocchio",
+      "anca"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Stai con i piedi più larghi delle spalle e le punte aperte, il manubrio tra le gambe",
+      "Scendi con il busto alto, ginocchia nella direzione dei piedi",
+      "Spingi sui piedi per tornare in piedi"
+    ],
+    "errore": "Far cadere le ginocchia verso l'interno.",
+    "piu_facile": "goblet-squat",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 4
+    },
+    "per_lato": false
+  },
+  {
+    "id": "squat-con-elastico",
+    "nome": "Squat con elastico",
+    "schema": "gambe-squat",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "elastico"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Metti l'elastico sotto i piedi e tienilo sulle spalle o all'altezza del petto",
+      "Scendi spingendo i fianchi indietro con il busto alto",
+      "Spingi sui piedi per risalire contro la tensione dell'elastico"
+    ],
+    "errore": "Chiudere le ginocchia verso l'interno risalendo.",
+    "piu_facile": "squat-a-corpo-libero",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "elastico",
+      "attrezzo": "elastico",
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "squat-con-salto",
+    "nome": "Squat con salto",
+    "schema": "gambe-squat",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "polpacci",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 1,
+      "pa": 0,
+      "b": 1,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Scendi in squat con controllo",
+      "Spingi esplosivamente e stacca i piedi da terra",
+      "Atterra morbido sulle punte e poi sui talloni, con le ginocchia piegate"
+    ],
+    "errore": "Atterrare con le ginocchia rigide o verso l'interno.",
+    "piu_facile": "squat-a-corpo-libero",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "hack-squat",
+    "nome": "Hack squat alla macchina",
+    "schema": "gambe-squat",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Appoggia la schiena e le spalle ai cuscini con i piedi sulla pedana",
+      "Scendi piegando le ginocchia finché le cosce sono circa parallele",
+      "Spingi sui piedi per risalire senza bloccare le ginocchia"
+    ],
+    "errore": "Staccare i talloni o le ginocchia verso l'interno.",
+    "piu_facile": "leg-press",
+    "piu_difficile": "back-squat-con-bilanciere",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 10
+    },
+    "per_lato": false
+  },
+  {
+    "id": "squat-al-multipower",
+    "nome": "Squat al multipower",
+    "schema": "gambe-squat",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "ginocchio",
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Posizionati sotto la barra con i piedi leggermente avanti",
+      "Scendi piegando le ginocchia con il busto alto",
+      "Spingi sui piedi per risalire senza bloccare le ginocchia"
+    ],
+    "errore": "Mettere i piedi troppo indietro caricando le ginocchia.",
+    "piu_facile": "leg-press",
+    "piu_difficile": "back-squat-con-bilanciere",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 10
+    },
+    "per_lato": false
+  },
+  {
+    "id": "back-squat-con-bilanciere",
+    "nome": "Squat con bilanciere",
+    "schema": "gambe-squat",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "bilanciere",
+      "rack"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "lombari",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "schiena",
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 5,
+      "max": 10
+    },
+    "esecuzione": [
+      "Posiziona la barra sulle spalle e fai un passo indietro nel rack",
+      "Scendi con busto stabile, ginocchia nella direzione dei piedi, finché le cosce sono circa parallele",
+      "Spingi sui piedi per tornare in piedi"
+    ],
+    "errore": "Far cadere il busto in avanti o chiudere le ginocchia.",
+    "piu_facile": "goblet-squat",
+    "piu_difficile": "front-squat",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 20
+    },
+    "per_lato": false
+  },
+  {
+    "id": "front-squat",
+    "nome": "Front squat",
+    "schema": "gambe-squat",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "palestra",
+    "attrezzi": [
+      "bilanciere",
+      "rack"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "addominali",
+        "lombari"
+      ]
+    },
+    "zone": [
+      "schiena",
+      "ginocchio",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 4,
+      "max": 8
+    },
+    "esecuzione": [
+      "Appoggia la barra davanti, sulle spalle, con gomiti alti",
+      "Scendi con busto verticale e ginocchia nella direzione dei piedi",
+      "Spingi sui piedi per risalire mantenendo i gomiti alti"
+    ],
+    "errore": "Far cadere i gomiti e curvare la schiena.",
+    "piu_facile": "back-squat-con-bilanciere",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 20
+    },
+    "per_lato": false
+  },
+  {
+    "id": "pistol-squat-assistito",
+    "nome": "Pistol squat assistito",
+    "schema": "gambe-squat",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 4,
+      "max": 8
+    },
+    "esecuzione": [
+      "Tieniti a un appiglio stabile con una mano e solleva una gamba davanti",
+      "Scendi piegando il ginocchio della gamba d'appoggio con controllo",
+      "Risali spingendo sul piede senza sbilanciarti"
+    ],
+    "errore": "Far cadere il ginocchio verso l'interno.",
+    "piu_facile": "squat-a-corpo-libero",
+    "piu_difficile": "pistol-squat",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "pistol-squat",
+    "nome": "Pistol squat",
+    "schema": "gambe-squat",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 2,
+      "max": 6
+    },
+    "esecuzione": [
+      "Sta in piedi su una gamba con l'altra sollevata davanti",
+      "Scendi in profondità controllando il peso sul piede intero",
+      "Risali spingendo sul piede senza perdere l'equilibrio"
+    ],
+    "errore": "Far cadere il ginocchio verso l'interno o staccare il tallone.",
+    "piu_facile": "pistol-squat-assistito",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "shrimp-squat",
+    "nome": "Shrimp squat",
+    "schema": "gambe-squat",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 2,
+      "max": 6
+    },
+    "esecuzione": [
+      "Sta su una gamba e porta l'altra indietro piegando il ginocchio, afferrando il piede con la mano",
+      "Scendi lentamente finché il ginocchio sfiora il pavimento",
+      "Risali spingendo sul piede d'appoggio"
+    ],
+    "errore": "Scendere di colpo battendo il ginocchio a terra.",
+    "piu_facile": "pistol-squat-assistito",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "ponte-glutei",
+    "nome": "Ponte per i glutei",
+    "schema": "gambe-anca",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "lombari"
+      ]
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Sdraiati con ginocchia piegate e piedi a terra, alla larghezza dei fianchi",
+      "Spingi i talloni e solleva il bacino fino a formare una linea tra spalle e ginocchia",
+      "Torna giù lentamente senza appoggiare il bacino"
+    ],
+    "errore": "Inarcare la zona lombare in alto.",
+    "piu_facile": null,
+    "piu_difficile": "ponte-glutei-monopodalico",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "ponte-glutei-monopodalico",
+    "nome": "Ponte per i glutei a una gamba",
+    "schema": "gambe-anca",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "lombari"
+      ]
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Sdraiati con un piede a terra e l'altra gamba distesa",
+      "Spingi sul tallone e solleva il bacino mantenendo i fianchi allineati",
+      "Torna giù lentamente"
+    ],
+    "errore": "Far ruotare il bacino verso il lato libero.",
+    "piu_facile": "ponte-glutei",
+    "piu_difficile": "hip-thrust",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "hip-thrust",
+    "nome": "Hip thrust",
+    "schema": "gambe-anca",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "panca",
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "lombari"
+      ]
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Appoggia la parte alta della schiena alla panca e i piedi a terra, il peso sul bacino",
+      "Spingi sui talloni e solleva il bacino fino ad allineare busto e cosce",
+      "Torna giù lentamente"
+    ],
+    "errore": "Inarcare la zona lombare invece di spingere con i glutei.",
+    "piu_facile": "ponte-glutei-monopodalico",
+    "piu_difficile": "hip-thrust-con-bilanciere",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 4
+    },
+    "per_lato": false
+  },
+  {
+    "id": "hip-thrust-con-bilanciere",
+    "nome": "Hip thrust con bilanciere",
+    "schema": "gambe-anca",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "palestra",
+    "attrezzi": [
+      "bilanciere",
+      "panca"
+    ],
+    "muscoli": {
+      "principali": [
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "lombari"
+      ]
+    },
+    "zone": [
+      "schiena",
+      "anca"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Appoggia la parte alta della schiena alla panca con la barra protetta sul bacino",
+      "Spingi sui talloni e solleva il bacino fino ad allineare busto e cosce",
+      "Torna giù lentamente senza appoggiare la barra"
+    ],
+    "errore": "Inarcare la zona lombare in alto.",
+    "piu_facile": "hip-thrust",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 20
+    },
+    "per_lato": false
+  },
+  {
+    "id": "stacco-rumeno-con-manubri",
+    "nome": "Stacco rumeno con manubri",
+    "schema": "gambe-anca",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "entrambi",
+    "attrezzi": [
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "femorali",
+        "glutei"
+      ],
+      "secondari": [
+        "lombari",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Stai con piedi alla larghezza dei fianchi e manubri davanti alle cosce",
+      "Spingi i fianchi indietro tenendo la schiena dritta e i manubri vicini alle gambe",
+      "Risali spingendo i fianchi in avanti"
+    ],
+    "errore": "Arrotondare la schiena o piegare troppo le ginocchia.",
+    "piu_facile": null,
+    "piu_difficile": "stacco-rumeno-con-bilanciere",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 4
+    },
+    "per_lato": false
+  },
+  {
+    "id": "stacco-rumeno-con-bilanciere",
+    "nome": "Stacco rumeno con bilanciere",
+    "schema": "gambe-anca",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "bilanciere"
+    ],
+    "muscoli": {
+      "principali": [
+        "femorali",
+        "glutei"
+      ],
+      "secondari": [
+        "lombari",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Impugna la barra e stai in piedi con ginocchia leggermente piegate",
+      "Spingi i fianchi indietro tenendo la barra vicina alle gambe e la schiena dritta",
+      "Risali spingendo i fianchi in avanti"
+    ],
+    "errore": "Arrotondare la schiena o portare la barra lontano.",
+    "piu_facile": "stacco-rumeno-con-manubri",
+    "piu_difficile": "stacco-da-terra",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 20
+    },
+    "per_lato": false
+  },
+  {
+    "id": "stacco-da-terra",
+    "nome": "Stacco da terra",
+    "schema": "gambe-anca",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "bilanciere"
+    ],
+    "muscoli": {
+      "principali": [
+        "glutei",
+        "femorali",
+        "lombari"
+      ],
+      "secondari": [
+        "quadricipiti",
+        "trapezio",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 4,
+      "max": 8
+    },
+    "esecuzione": [
+      "Stai con i piedi alla larghezza dei fianchi, la barra sopra il centro del piede e la schiena dritta",
+      "Spingi sui piedi e solleva la barra mantenendola vicina alle gambe",
+      "Torna giù controllando il movimento con la schiena dritta"
+    ],
+    "errore": "Arrotondare la schiena o staccare la barra da terra tirando con le braccia.",
+    "piu_facile": "stacco-rumeno-con-bilanciere",
+    "piu_difficile": "stacco-sumo",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 20
+    },
+    "per_lato": false
+  },
+  {
+    "id": "stacco-sumo",
+    "nome": "Stacco sumo",
+    "schema": "gambe-anca",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "palestra",
+    "attrezzi": [
+      "bilanciere"
+    ],
+    "muscoli": {
+      "principali": [
+        "glutei",
+        "femorali",
+        "quadricipiti"
+      ],
+      "secondari": [
+        "adduttori",
+        "lombari",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "schiena",
+      "anca"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 4,
+      "max": 8
+    },
+    "esecuzione": [
+      "Stai con i piedi larghi e le punte aperte, la barra tra le gambe",
+      "Spingi sui piedi e solleva la barra con la schiena dritta",
+      "Torna giù controllando il movimento"
+    ],
+    "errore": "Far chiudere le ginocchia verso l'interno.",
+    "piu_facile": "stacco-da-terra",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 20
+    },
+    "per_lato": false
+  },
+  {
+    "id": "stacco-monopodalico-con-kettlebell",
+    "nome": "Stacco a una gamba con kettlebell",
+    "schema": "gambe-anca",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "kettlebell"
+    ],
+    "muscoli": {
+      "principali": [
+        "glutei",
+        "femorali"
+      ],
+      "secondari": [
+        "lombari",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Tieni la kettlebell con una mano e il peso su una gamba",
+      "Spingi i fianchi indietro e porta l'altra gamba indietro con la schiena dritta",
+      "Risali spingendo i fianchi in avanti"
+    ],
+    "errore": "Ruotare il bacino o arrotondare la schiena.",
+    "piu_facile": "stacco-rumeno-con-manubri",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "kettlebell",
+      "partenza": 8
+    },
+    "per_lato": true
+  },
+  {
+    "id": "kettlebell-swing",
+    "nome": "Kettlebell swing",
+    "schema": "gambe-anca",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "kettlebell"
+    ],
+    "muscoli": {
+      "principali": [
+        "glutei",
+        "femorali"
+      ],
+      "secondari": [
+        "lombari",
+        "addominali",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 1,
+      "pa": 0,
+      "b": 1,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Stai con i piedi alla larghezza delle spalle, la kettlebell tra le gambe e la schiena dritta",
+      "Spingi i fianchi in avanti con forza facendo oscillare la kettlebell fino al petto",
+      "Lascia tornare la kettlebell tra le gambe spingendo i fianchi indietro"
+    ],
+    "errore": "Sollevare la kettlebell con le braccia invece di spingere con i fianchi.",
+    "piu_facile": "stacco-rumeno-con-manubri",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "kettlebell",
+      "partenza": 8
+    },
+    "per_lato": false
+  },
+  {
+    "id": "good-morning",
+    "nome": "Good morning con bilanciere",
+    "schema": "gambe-anca",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "palestra",
+    "attrezzi": [
+      "bilanciere",
+      "rack"
+    ],
+    "muscoli": {
+      "principali": [
+        "femorali",
+        "glutei",
+        "lombari"
+      ],
+      "secondari": [
+        "addominali"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Appoggia la barra sulle spalle, ginocchia leggermente piegate",
+      "Spingi i fianchi indietro con la schiena dritta fino a sentire i femorali",
+      "Risali spingendo i fianchi in avanti"
+    ],
+    "errore": "Arrotondare la schiena o scendere troppo.",
+    "piu_facile": "stacco-rumeno-con-bilanciere",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 20
+    },
+    "per_lato": false
+  },
+  {
+    "id": "iperestensioni",
+    "nome": "Iperestensioni",
+    "schema": "gambe-anca",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "lombari",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Appoggia i fianchi sul supporto con i piedi bloccati",
+      "Scendi con la schiena dritta senza arrotondare",
+      "Risali fino ad allineare busto e gambe senza inarcare"
+    ],
+    "errore": "Inarcare troppo la schiena in alto.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 10
+    },
+    "per_lato": false
+  },
+  {
+    "id": "leg-curl-sdraiato",
+    "nome": "Leg curl sdraiato",
+    "schema": "gambe-anca",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "femorali"
+      ],
+      "secondari": [
+        "polpacci"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Sdraiati a pancia in giù con il cuscino sopra le caviglie",
+      "Porta i talloni verso i glutei senza sollevare il bacino",
+      "Torna giù lentamente"
+    ],
+    "errore": "Sollevare il bacino per aiutarsi.",
+    "piu_facile": null,
+    "piu_difficile": "curl-femorali-con-scivolamento",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "leg-curl-seduto",
+    "nome": "Leg curl seduto",
+    "schema": "gambe-anca",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "femorali"
+      ],
+      "secondari": [
+        "polpacci"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Siediti con la schiena appoggiata e il cuscino sopra le caviglie",
+      "Porta i talloni indietro e verso il basso senza scattare",
+      "Torna avanti lentamente"
+    ],
+    "errore": "Usare lo slancio per piegare le gambe.",
+    "piu_facile": null,
+    "piu_difficile": "curl-femorali-con-scivolamento",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "curl-femorali-con-scivolamento",
+    "nome": "Curl femorali con scivolamento",
+    "schema": "gambe-anca",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "femorali"
+      ],
+      "secondari": [
+        "glutei",
+        "polpacci"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Sdraiati sulla schiena con i talloni su un panno o slider liscio e il bacino sollevato",
+      "Porta i talloni verso i glutei mantenendo il bacino alto",
+      "Torna lentamente con le gambe distese"
+    ],
+    "errore": "Far cadere il bacino durante il movimento.",
+    "piu_facile": "leg-curl-sdraiato",
+    "piu_difficile": "nordic-curl",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "nordic-curl",
+    "nome": "Nordic curl",
+    "schema": "gambe-anca",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "tappetino",
+      "sedia-o-rialzo"
+    ],
+    "muscoli": {
+      "principali": [
+        "femorali"
+      ],
+      "secondari": [
+        "glutei",
+        "polpacci"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 4,
+      "pa": 0,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 2,
+      "max": 6
+    },
+    "esecuzione": [
+      "Inginocchiati e blocca le caviglie sotto un appoggio fisso e pesante",
+      "Scendi in avanti il più lentamente possibile con il corpo in linea",
+      "Aiutati con le mani per risalire e ripeti"
+    ],
+    "errore": "Piegare i fianchi invece di tenere il corpo in linea.",
+    "piu_facile": "curl-femorali-con-scivolamento",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "donkey-kick",
+    "nome": "Calcio indietro a quattro zampe (donkey kick)",
+    "schema": "gambe-anca",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "glutei"
+      ],
+      "secondari": [
+        "femorali"
+      ]
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Mettiti a quattro zampe con la schiena neutra",
+      "Estendi una gamba indietro spingendo il tallone verso l'alto",
+      "Torna giù lentamente senza appoggiare il ginocchio"
+    ],
+    "errore": "Inarcare la schiena invece di muovere l'anca.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "abduzioni-alla-macchina",
+    "nome": "Abduzioni alla macchina",
+    "schema": "gambe-anca",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "glutei"
+      ],
+      "secondari": [
+        "addominali"
+      ]
+    },
+    "zone": [
+      "anca"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 12,
+      "max": 15
+    },
+    "esecuzione": [
+      "Siediti con la schiena appoggiata e i cuscini all'esterno delle ginocchia",
+      "Apri le gambe spingendo verso l'esterno senza ruotare il bacino",
+      "Torna lentamente senza far sbattere i pesi"
+    ],
+    "errore": "Spingere con il busto o ruotare il bacino.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "clamshell",
+    "nome": "Clamshell (conchiglia)",
+    "schema": "gambe-anca",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "glutei"
+      ],
+      "secondari": [
+        "addominali"
+      ]
+    },
+    "zone": [
+      "anca"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 12,
+      "max": 15
+    },
+    "esecuzione": [
+      "Sdraiati su un fianco con le ginocchia piegate e i piedi uniti",
+      "Apri il ginocchio superiore senza far ruotare il bacino",
+      "Torna lentamente"
+    ],
+    "errore": "Far ruotare il bacino indietro.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "affondi-sul-posto",
+    "nome": "Affondi sul posto",
+    "schema": "gambe-affondo",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Fai un passo avanti e mantieni il busto alto",
+      "Scendi piegando entrambe le ginocchia, senza far toccare il ginocchio posteriore a terra",
+      "Spingi sul piede anteriore per tornare alla partenza"
+    ],
+    "errore": "Far superare al ginocchio la punta del piede e perdere l'equilibrio.",
+    "piu_facile": null,
+    "piu_difficile": "affondi-camminati",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "affondi-indietro",
+    "nome": "Affondi indietro",
+    "schema": "gambe-affondo",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Fai un passo indietro e abbassa il ginocchio posteriore con controllo",
+      "Tieni il busto alto e il peso sul piede anteriore",
+      "Spingi sul piede anteriore per tornare in piedi"
+    ],
+    "errore": "Fare un passo troppo corto.",
+    "piu_facile": null,
+    "piu_difficile": "affondi-camminati",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "affondi-camminati",
+    "nome": "Affondi camminati",
+    "schema": "gambe-affondo",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Fai un passo avanti e scendi in affondo con controllo",
+      "Spingi sul piede anteriore e porta avanti l'altra gamba",
+      "Prosegui camminando mantenendo il busto alto"
+    ],
+    "errore": "Fare passi troppo corti o curvare il busto.",
+    "piu_facile": "affondi-sul-posto",
+    "piu_difficile": "affondi-con-bilanciere",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "affondi-laterali",
+    "nome": "Affondi laterali",
+    "schema": "gambe-affondo",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "glutei",
+        "quadricipiti"
+      ],
+      "secondari": [
+        "adduttori",
+        "femorali"
+      ]
+    },
+    "zone": [
+      "ginocchio",
+      "anca"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Fai un passo di lato mantenendo i piedi paralleli",
+      "Siediti sul fianco piegando il ginocchio, l'altra gamba resta distesa",
+      "Spingi sul piede per tornare alla partenza"
+    ],
+    "errore": "Far girare il ginocchio verso l'interno.",
+    "piu_facile": "affondi-sul-posto",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "step-up",
+    "nome": "Step-up",
+    "schema": "gambe-affondo",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "sedia-o-rialzo"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "polpacci"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Appoggia un piede su un gradino stabile",
+      "Spingi sul piede d'appoggio per salire senza darti slancio",
+      "Scendi lentamente controllando il movimento"
+    ],
+    "errore": "Spingere con la gamba che resta a terra.",
+    "piu_facile": null,
+    "piu_difficile": "step-up-con-manubri",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "step-up-con-manubri",
+    "nome": "Step-up con manubri",
+    "schema": "gambe-affondo",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sedia-o-rialzo",
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Tieni un manubrio per mano e appoggia un piede su un gradino stabile",
+      "Spingi sul piede d'appoggio per salire senza darti slancio",
+      "Scendi lentamente controllando il movimento"
+    ],
+    "errore": "Dare slancio con la gamba che resta a terra.",
+    "piu_facile": "step-up",
+    "piu_difficile": "squat-bulgaro",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 4
+    },
+    "per_lato": true
+  },
+  {
+    "id": "squat-bulgaro",
+    "nome": "Squat bulgaro",
+    "schema": "gambe-affondo",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sedia-o-rialzo"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Appoggia il piede posteriore su una sedia o panca stabile alle tue spalle",
+      "Scendi piegando il ginocchio anteriore con il busto alto",
+      "Spingi sul piede anteriore per risalire"
+    ],
+    "errore": "Portare il piede anteriore troppo vicino alla panca.",
+    "piu_facile": "affondi-camminati",
+    "piu_difficile": "squat-bulgaro-con-manubri",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "squat-bulgaro-con-manubri",
+    "nome": "Squat bulgaro con manubri",
+    "schema": "gambe-affondo",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sedia-o-rialzo",
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 10
+    },
+    "esecuzione": [
+      "Tieni un manubrio per mano e appoggia il piede posteriore su un supporto stabile",
+      "Scendi piegando il ginocchio anteriore con il busto alto",
+      "Spingi sul piede anteriore per risalire"
+    ],
+    "errore": "Portare il piede anteriore troppo vicino al supporto.",
+    "piu_facile": "squat-bulgaro",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 4
+    },
+    "per_lato": true
+  },
+  {
+    "id": "affondi-curtsy",
+    "nome": "Affondi incrociati (curtsy)",
+    "schema": "gambe-affondo",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "glutei",
+        "quadricipiti"
+      ],
+      "secondari": [
+        "adduttori",
+        "femorali"
+      ]
+    },
+    "zone": [
+      "ginocchio",
+      "anca"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Porta una gamba indietro, incrociandola dietro l'altra",
+      "Scendi piegando entrambe le ginocchia con il busto alto",
+      "Spingi sul piede anteriore per tornare alla posizione di partenza"
+    ],
+    "errore": "Far cadere il ginocchio verso l'interno.",
+    "piu_facile": "affondi-sul-posto",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "affondi-con-bilanciere",
+    "nome": "Affondi con bilanciere",
+    "schema": "gambe-affondo",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "palestra",
+    "attrezzi": [
+      "bilanciere",
+      "rack"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "addominali"
+      ]
+    },
+    "zone": [
+      "ginocchio",
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Appoggia la barra sulle spalle e fai un passo avanti",
+      "Scendi piegando le ginocchia con il busto alto",
+      "Spingi sul piede anteriore per tornare alla partenza"
+    ],
+    "errore": "Far curvare il busto in avanti.",
+    "piu_facile": "affondi-camminati",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 20
+    },
+    "per_lato": true
+  },
+  {
+    "id": "affondo-con-salto",
+    "nome": "Affondi con salto",
+    "schema": "gambe-affondo",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "polpacci"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 1,
+      "pa": 0,
+      "b": 1,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Scendi in affondo e controlla il busto alto",
+      "Spingi con forza e salta cambiando gamba",
+      "Atterra morbido in affondo con il ginocchio sopra la caviglia"
+    ],
+    "errore": "Atterrare con le ginocchia rigide.",
+    "piu_facile": "affondi-sul-posto",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "skater-squat",
+    "nome": "Skater squat",
+    "schema": "gambe-affondo",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "adduttori"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 4,
+      "max": 8
+    },
+    "esecuzione": [
+      "Sta su una gamba con l'altra piegata dietro di te",
+      "Scendi lentamente portando il ginocchio posteriore verso il pavimento",
+      "Risali spingendo sul piede d'appoggio"
+    ],
+    "errore": "Cadere sul ginocchio posteriore senza controllo.",
+    "piu_facile": "affondi-laterali",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "calf-raise-a-corpo-libero",
+    "nome": "Calf raise a corpo libero",
+    "schema": "polpacci",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "polpacci"
+      ],
+      "secondari": []
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 12,
+      "max": 20
+    },
+    "esecuzione": [
+      "Sta in piedi con i piedi alla larghezza dei fianchi",
+      "Solleva i talloni il più possibile",
+      "Scendi lentamente fino a toccare il pavimento"
+    ],
+    "errore": "Rimbalzare senza controllare la discesa.",
+    "piu_facile": null,
+    "piu_difficile": "calf-raise-su-gradino",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "calf-raise-su-gradino",
+    "nome": "Calf raise su gradino",
+    "schema": "polpacci",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sedia-o-rialzo"
+    ],
+    "muscoli": {
+      "principali": [
+        "polpacci"
+      ],
+      "secondari": []
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Appoggia l'avampiede su un gradino con i talloni nel vuoto, tieniti a un appoggio",
+      "Solleva i talloni il più possibile",
+      "Scendi lentamente sotto il livello del gradino"
+    ],
+    "errore": "Rimbalzare in basso.",
+    "piu_facile": "calf-raise-a-corpo-libero",
+    "piu_difficile": "calf-raise-monopodalico",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "calf-raise-monopodalico",
+    "nome": "Calf raise a una gamba",
+    "schema": "polpacci",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sedia-o-rialzo"
+    ],
+    "muscoli": {
+      "principali": [
+        "polpacci"
+      ],
+      "secondari": []
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Appoggia l'avampiede di una gamba su un gradino, l'altra gamba sollevata",
+      "Solleva il tallone il più possibile",
+      "Scendi lentamente fino a sentire l'allungamento"
+    ],
+    "errore": "Rimbalzare in basso senza controllo.",
+    "piu_facile": "calf-raise-su-gradino",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "calf-raise-con-manubri",
+    "nome": "Calf raise con manubri",
+    "schema": "polpacci",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "manubri",
+      "sedia-o-rialzo"
+    ],
+    "muscoli": {
+      "principali": [
+        "polpacci"
+      ],
+      "secondari": [
+        "avambracci"
+      ]
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Tieni un manubrio per mano e appoggia l'avampiede su un gradino",
+      "Solleva i talloni il più possibile",
+      "Scendi lentamente fino a sentire l'allungamento"
+    ],
+    "errore": "Piegare le ginocchia per aiutarsi.",
+    "piu_facile": "calf-raise-su-gradino",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 2
+    },
+    "per_lato": false
+  },
+  {
+    "id": "calf-raise-in-piedi-alla-macchina",
+    "nome": "Calf raise in piedi alla macchina",
+    "schema": "polpacci",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "polpacci"
+      ],
+      "secondari": []
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Appoggia le spalle ai cuscini e l'avampiede sulla pedana",
+      "Solleva i talloni il più possibile",
+      "Scendi lentamente fino a sentire l'allungamento"
+    ],
+    "errore": "Piegare le ginocchia durante il sollevamento.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "calf-raise-seduto-alla-macchina",
+    "nome": "Calf raise seduto alla macchina",
+    "schema": "polpacci",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "polpacci"
+      ],
+      "secondari": []
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 12,
+      "max": 15
+    },
+    "esecuzione": [
+      "Siediti con le ginocchia sotto il cuscino e l'avampiede sulla pedana",
+      "Solleva i talloni il più possibile",
+      "Scendi lentamente fino a sentire l'allungamento"
+    ],
+    "errore": "Rimbalzare in basso.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "curl-con-manubri",
+    "nome": "Curl con manubri",
+    "schema": "braccia-bicipiti",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "entrambi",
+    "attrezzi": [
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "bicipiti"
+      ],
+      "secondari": [
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Stai in piedi con un manubrio per mano, gomiti vicini al busto",
+      "Piega i gomiti portando i manubri verso le spalle senza muovere il busto",
+      "Scendi lentamente fino a braccia quasi tese"
+    ],
+    "errore": "Dondolare il busto per sollevare il peso.",
+    "piu_facile": null,
+    "piu_difficile": "curl-con-bilanciere",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 2
+    },
+    "per_lato": false
+  },
+  {
+    "id": "curl-a-martello",
+    "nome": "Curl a martello",
+    "schema": "braccia-bicipiti",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "entrambi",
+    "attrezzi": [
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "bicipiti",
+        "avambracci"
+      ],
+      "secondari": []
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Stai in piedi con i palmi uno di fronte all'altro, gomiti vicini al busto",
+      "Piega i gomiti portando i manubri verso le spalle",
+      "Scendi lentamente fino a braccia quasi tese"
+    ],
+    "errore": "Muovere i gomiti in avanti o dondolare il busto.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 2
+    },
+    "per_lato": false
+  },
+  {
+    "id": "curl-concentrato",
+    "nome": "Curl concentrato",
+    "schema": "braccia-bicipiti",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "manubri",
+      "panca"
+    ],
+    "muscoli": {
+      "principali": [
+        "bicipiti"
+      ],
+      "secondari": [
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Siediti con il gomito appoggiato all'interno della coscia",
+      "Piega il gomito portando il manubrio verso la spalla",
+      "Scendi lentamente fino a braccio quasi disteso"
+    ],
+    "errore": "Staccare il gomito dalla coscia.",
+    "piu_facile": "curl-con-manubri",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 2
+    },
+    "per_lato": true
+  },
+  {
+    "id": "curl-panca-inclinata",
+    "nome": "Curl su panca inclinata",
+    "schema": "braccia-bicipiti",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "manubri",
+      "panca"
+    ],
+    "muscoli": {
+      "principali": [
+        "bicipiti"
+      ],
+      "secondari": [
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Siediti sulla panca inclinata con le braccia lungo il corpo e i palmi in avanti",
+      "Piega i gomiti senza muoverli in avanti",
+      "Scendi lentamente fino a braccia quasi tese"
+    ],
+    "errore": "Portare i gomiti in avanti per aiutarsi.",
+    "piu_facile": "curl-con-manubri",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 2
+    },
+    "per_lato": false
+  },
+  {
+    "id": "curl-con-bilanciere",
+    "nome": "Curl con bilanciere",
+    "schema": "braccia-bicipiti",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "bilanciere"
+    ],
+    "muscoli": {
+      "principali": [
+        "bicipiti"
+      ],
+      "secondari": [
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Impugna la barra a palmi in alto, mani alla larghezza delle spalle",
+      "Piega i gomiti portando la barra verso le spalle senza dondolare",
+      "Scendi lentamente fino a braccia quasi tese"
+    ],
+    "errore": "Inarcare la schiena per sollevare il peso.",
+    "piu_facile": "curl-con-manubri",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 10
+    },
+    "per_lato": false
+  },
+  {
+    "id": "curl-al-cavo",
+    "nome": "Curl ai cavi",
+    "schema": "braccia-bicipiti",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "cavi"
+    ],
+    "muscoli": {
+      "principali": [
+        "bicipiti"
+      ],
+      "secondari": [
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Stai davanti al cavo basso con gomiti vicini al busto",
+      "Piega i gomiti portando l'impugnatura verso le spalle",
+      "Torna giù lentamente mantenendo la tensione"
+    ],
+    "errore": "Dondolare il busto.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "cavi",
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "curl-con-elastico",
+    "nome": "Curl con elastico",
+    "schema": "braccia-bicipiti",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "elastico"
+    ],
+    "muscoli": {
+      "principali": [
+        "bicipiti"
+      ],
+      "secondari": [
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Metti il centro dell'elastico sotto i piedi e impugna le estremità con i palmi in alto",
+      "Piega i gomiti portando le mani verso le spalle",
+      "Scendi lentamente senza lasciare lo scatto"
+    ],
+    "errore": "Muovere i gomiti in avanti.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "elastico",
+      "attrezzo": "elastico",
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "curl-alla-macchina-scott",
+    "nome": "Curl alla panca Scott",
+    "schema": "braccia-bicipiti",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "bicipiti"
+      ],
+      "secondari": [
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Siediti con le braccia appoggiate sul supporto inclinato",
+      "Piega i gomiti portando l'impugnatura verso le spalle",
+      "Scendi lentamente senza stendere del tutto i gomiti"
+    ],
+    "errore": "Estendere completamente i gomiti in basso con carico elevato.",
+    "piu_facile": "curl-con-manubri",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "curl-inverso",
+    "nome": "Curl inverso",
+    "schema": "braccia-bicipiti",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "bilanciere"
+    ],
+    "muscoli": {
+      "principali": [
+        "avambracci"
+      ],
+      "secondari": [
+        "bicipiti"
+      ]
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 12
+    },
+    "esecuzione": [
+      "Impugna la barra o i manubri con i palmi verso il basso",
+      "Piega i gomiti portando il peso verso le spalle con i polsi dritti",
+      "Scendi lentamente a braccia quasi tese"
+    ],
+    "errore": "Piegare i polsi.",
+    "piu_facile": "curl-con-manubri",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 10
+    },
+    "per_lato": false
+  },
+  {
+    "id": "dip-su-panca",
+    "nome": "Dip su panca",
+    "schema": "braccia-tricipiti",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "sedia-o-rialzo"
+    ],
+    "muscoli": {
+      "principali": [
+        "tricipiti"
+      ],
+      "secondari": [
+        "pettorali",
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Appoggia le mani su una sedia o panca stabile dietro di te, gambe piegate",
+      "Scendi piegando i gomiti all'indietro finché le braccia sono a circa 90 gradi",
+      "Spingi per risalire senza bloccare i gomiti"
+    ],
+    "errore": "Scendere troppo caricando le spalle.",
+    "piu_facile": null,
+    "piu_difficile": "dip-su-panca-piedi-rialzati",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "dip-su-panca-piedi-rialzati",
+    "nome": "Dip su panca con piedi rialzati",
+    "schema": "braccia-tricipiti",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "sedia-o-rialzo"
+    ],
+    "muscoli": {
+      "principali": [
+        "tricipiti"
+      ],
+      "secondari": [
+        "pettorali",
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Appoggia le mani su una sedia stabile e i piedi su un'altra, gambe tese",
+      "Scendi piegando i gomiti all'indietro finché le braccia sono a circa 90 gradi",
+      "Spingi per risalire senza bloccare i gomiti"
+    ],
+    "errore": "Scendere troppo caricando le spalle.",
+    "piu_facile": "dip-su-panca",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "kickback-con-manubrio",
+    "nome": "Kickback con manubrio",
+    "schema": "braccia-tricipiti",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "entrambi",
+    "attrezzi": [
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "tricipiti"
+      ],
+      "secondari": [
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Piega il busto in avanti con schiena dritta e gomito vicino al fianco",
+      "Estendi il braccio indietro senza muovere il gomito",
+      "Torna lentamente alla posizione di partenza"
+    ],
+    "errore": "Muovere tutto il braccio invece di estendere il gomito.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 2
+    },
+    "per_lato": true
+  },
+  {
+    "id": "pushdown-ai-cavi",
+    "nome": "Pushdown ai cavi",
+    "schema": "braccia-tricipiti",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "cavi"
+    ],
+    "muscoli": {
+      "principali": [
+        "tricipiti"
+      ],
+      "secondari": []
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Stai davanti al cavo alto con gomiti vicini ai fianchi",
+      "Estendi i gomiti spingendo l'impugnatura verso il basso",
+      "Torna su lentamente senza muovere i gomiti"
+    ],
+    "errore": "Dondolare il busto o staccare i gomiti.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "cavi",
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "estensioni-tricipiti-con-elastico",
+    "nome": "Estensioni tricipiti con elastico",
+    "schema": "braccia-tricipiti",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "elastico"
+    ],
+    "muscoli": {
+      "principali": [
+        "tricipiti"
+      ],
+      "secondari": []
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Fissa l'elastico in alto e impugnalo con i gomiti vicini ai fianchi",
+      "Estendi i gomiti spingendo verso il basso",
+      "Torna su lentamente senza muovere i gomiti"
+    ],
+    "errore": "Allargare i gomiti.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "elastico",
+      "attrezzo": "elastico",
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "french-press-con-manubri",
+    "nome": "French press con manubri",
+    "schema": "braccia-tricipiti",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "manubri",
+      "panca"
+    ],
+    "muscoli": {
+      "principali": [
+        "tricipiti"
+      ],
+      "secondari": []
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Sdraiati sulla panca con i manubri sopra il petto",
+      "Piega i gomiti portando i manubri ai lati della testa senza muovere le spalle",
+      "Estendi i gomiti per tornare su"
+    ],
+    "errore": "Allargare i gomiti.",
+    "piu_facile": null,
+    "piu_difficile": "french-press-con-bilanciere",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 2
+    },
+    "per_lato": false
+  },
+  {
+    "id": "french-press-con-bilanciere",
+    "nome": "French press con bilanciere",
+    "schema": "braccia-tricipiti",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "bilanciere",
+      "panca"
+    ],
+    "muscoli": {
+      "principali": [
+        "tricipiti"
+      ],
+      "secondari": []
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Sdraiati sulla panca con la barra sopra il petto",
+      "Piega i gomiti portando la barra verso la fronte con controllo",
+      "Estendi i gomiti per tornare su"
+    ],
+    "errore": "Allargare i gomiti e portare la barra troppo in avanti.",
+    "piu_facile": "french-press-con-manubri",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 10
+    },
+    "per_lato": false
+  },
+  {
+    "id": "estensioni-sopra-la-testa-con-manubrio",
+    "nome": "Estensioni sopra la testa con manubrio",
+    "schema": "braccia-tricipiti",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "tricipiti"
+      ],
+      "secondari": []
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Siediti o stai in piedi con un manubrio sopra la testa, impugnato con entrambe le mani",
+      "Piega i gomiti portando il manubrio dietro la testa",
+      "Estendi i gomiti per tornare su"
+    ],
+    "errore": "Allargare i gomiti e inarcare la schiena.",
+    "piu_facile": "estensioni-tricipiti-con-elastico",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 2
+    },
+    "per_lato": false
+  },
+  {
+    "id": "panca-presa-stretta",
+    "nome": "Panca piana a presa stretta",
+    "schema": "braccia-tricipiti",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "bilanciere",
+      "panca",
+      "rack"
+    ],
+    "muscoli": {
+      "principali": [
+        "tricipiti",
+        "pettorali"
+      ],
+      "secondari": [
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Sdraiati sulla panca e afferra la barra con mani leggermente più strette delle spalle",
+      "Scendi con i gomiti vicini al busto fino a sfiorare il petto",
+      "Spingi la barra verso l'alto restando stabile"
+    ],
+    "errore": "Stringere troppo le mani e caricare i polsi.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "bilanciere",
+      "partenza": 20
+    },
+    "per_lato": false
+  },
+  {
+    "id": "alzate-laterali",
+    "nome": "Alzate laterali con manubri",
+    "schema": "spalle-isolamento",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "entrambi",
+    "attrezzi": [
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi laterali"
+      ],
+      "secondari": [
+        "trapezio",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Stai in piedi con un manubrio per mano e i gomiti leggermente piegati",
+      "Solleva le braccia ai lati fino all'altezza delle spalle",
+      "Scendi lentamente senza abbandonare il peso"
+    ],
+    "errore": "Usare lo slancio del busto.",
+    "piu_facile": null,
+    "piu_difficile": "alzate-laterali-ai-cavi",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 2
+    },
+    "per_lato": false
+  },
+  {
+    "id": "alzate-laterali-con-elastico",
+    "nome": "Alzate laterali con elastico",
+    "schema": "spalle-isolamento",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "elastico"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi laterali"
+      ],
+      "secondari": [
+        "trapezio",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Metti l'elastico sotto i piedi e impugnalo con i gomiti leggermente piegati",
+      "Solleva le braccia ai lati fino all'altezza delle spalle",
+      "Scendi lentamente mantenendo la tensione"
+    ],
+    "errore": "Sollevare le spalle verso le orecchie.",
+    "piu_facile": null,
+    "piu_difficile": "alzate-laterali",
+    "carico": {
+      "tipo": "elastico",
+      "attrezzo": "elastico",
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "alzate-laterali-ai-cavi",
+    "nome": "Alzate laterali ai cavi",
+    "schema": "spalle-isolamento",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "cavi"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi laterali"
+      ],
+      "secondari": [
+        "trapezio",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Stai di lato al cavo basso e impugna con la mano lontana",
+      "Solleva il braccio di lato fino all'altezza della spalla",
+      "Torna giù lentamente senza abbandonare il cavo"
+    ],
+    "errore": "Usare lo slancio del busto.",
+    "piu_facile": "alzate-laterali",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "cavi",
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "alzate-frontali",
+    "nome": "Alzate frontali con manubri",
+    "schema": "spalle-isolamento",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "entrambi",
+    "attrezzi": [
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi anteriori"
+      ],
+      "secondari": [
+        "deltoidi laterali",
+        "pettorali"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 12
+    },
+    "esecuzione": [
+      "Stai in piedi con un manubrio per mano davanti alle cosce",
+      "Solleva un braccio in avanti fino all'altezza della spalla",
+      "Scendi lentamente e alterna le braccia"
+    ],
+    "errore": "Dondolare il busto per sollevare il peso.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 2
+    },
+    "per_lato": false
+  },
+  {
+    "id": "alzate-posteriori-busto-flesso",
+    "nome": "Alzate posteriori a busto flesso",
+    "schema": "spalle-isolamento",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi posteriori"
+      ],
+      "secondari": [
+        "romboidi",
+        "trapezio"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Piega il busto in avanti con la schiena dritta e i manubri sotto di te",
+      "Apri le braccia ai lati portando i gomiti all'altezza delle spalle",
+      "Torna giù lentamente"
+    ],
+    "errore": "Usare lo slancio o inarcare la schiena.",
+    "piu_facile": "pec-deck-inverso",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 2
+    },
+    "per_lato": false
+  },
+  {
+    "id": "pec-deck-inverso",
+    "nome": "Pec deck inverso",
+    "schema": "spalle-isolamento",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "palestra",
+    "attrezzi": [
+      "macchina"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi posteriori"
+      ],
+      "secondari": [
+        "romboidi",
+        "trapezio"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Siediti rivolto verso il cuscino con le impugnature davanti a te",
+      "Apri le braccia all'indietro avvicinando le scapole",
+      "Torna avanti lentamente senza far appoggiare i pesi"
+    ],
+    "errore": "Sollevare le spalle verso le orecchie.",
+    "piu_facile": null,
+    "piu_difficile": "alzate-posteriori-busto-flesso",
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "macchina",
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "scrollate-con-manubri",
+    "nome": "Scrollate con manubri",
+    "schema": "spalle-isolamento",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "entrambi",
+    "attrezzi": [
+      "manubri"
+    ],
+    "muscoli": {
+      "principali": [
+        "trapezio"
+      ],
+      "secondari": [
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "collo"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Stai in piedi con un manubrio per mano, braccia lungo il corpo",
+      "Solleva le spalle verso le orecchie senza ruotarle",
+      "Scendi lentamente"
+    ],
+    "errore": "Ruotare le spalle in cerchio.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "manubri",
+      "partenza": 2
+    },
+    "per_lato": false
+  },
+  {
+    "id": "rotazioni-esterne-con-elastico",
+    "nome": "Rotazioni esterne con elastico",
+    "schema": "spalle-isolamento",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "elastico"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi posteriori"
+      ],
+      "secondari": [
+        "romboidi"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 12,
+      "max": 15
+    },
+    "esecuzione": [
+      "Fissa l'elastico all'altezza del gomito e tieni il gomito vicino al fianco piegato a 90 gradi",
+      "Ruota l'avambraccio verso l'esterno mantenendo il gomito fermo",
+      "Torna lentamente alla partenza"
+    ],
+    "errore": "Staccare il gomito dal fianco.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "elastico",
+      "attrezzo": "elastico",
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "plank-sulle-ginocchia",
+    "nome": "Plank sulle ginocchia",
+    "schema": "core",
+    "tipo": "tenuta",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "obliqui",
+        "lombari"
+      ]
+    },
+    "zone": [],
+    "ritmo": {
+      "tenuta": 20
+    },
+    "ripetizioni": {
+      "secondi": 20
+    },
+    "esecuzione": [
+      "Appoggia gli avambracci e le ginocchia sul tappetino con i gomiti sotto le spalle",
+      "Contrai l'addome e tieni il corpo in linea dalle ginocchia alla testa",
+      "Respira normalmente per tutta la tenuta"
+    ],
+    "errore": "Lasciar cadere il bacino o inarcare la schiena.",
+    "piu_facile": null,
+    "piu_difficile": "plank",
+    "carico": {
+      "tipo": "tenuta",
+      "attrezzo": null,
+      "partenza": 15
+    },
+    "per_lato": false
+  },
+  {
+    "id": "plank",
+    "nome": "Plank",
+    "schema": "core",
+    "tipo": "tenuta",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "obliqui",
+        "lombari",
+        "glutei"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "tenuta": 30
+    },
+    "ripetizioni": {
+      "secondi": 30
+    },
+    "esecuzione": [
+      "Appoggia gli avambracci e le punte dei piedi con i gomiti sotto le spalle",
+      "Contrai addome e glutei e tieni il corpo in linea",
+      "Respira normalmente per tutta la tenuta"
+    ],
+    "errore": "Lasciar cadere il bacino o inarcare la schiena.",
+    "piu_facile": "plank-sulle-ginocchia",
+    "piu_difficile": "plank-con-tocco-spalla",
+    "carico": {
+      "tipo": "tenuta",
+      "attrezzo": null,
+      "partenza": 20
+    },
+    "per_lato": false
+  },
+  {
+    "id": "plank-laterale",
+    "nome": "Plank laterale",
+    "schema": "core",
+    "tipo": "tenuta",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "obliqui"
+      ],
+      "secondari": [
+        "addominali",
+        "deltoidi laterali",
+        "glutei"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "tenuta": 20
+    },
+    "ripetizioni": {
+      "secondi": 20
+    },
+    "esecuzione": [
+      "Appoggia l'avambraccio a terra con il gomito sotto la spalla e le gambe distese",
+      "Solleva il bacino fino a formare una linea dalla testa ai piedi",
+      "Respira normalmente e ripeti dall'altro lato"
+    ],
+    "errore": "Lasciar cadere il bacino verso il pavimento.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "tenuta",
+      "attrezzo": null,
+      "partenza": 15
+    },
+    "per_lato": true
+  },
+  {
+    "id": "plank-con-tocco-spalla",
+    "nome": "Plank con tocco di spalla",
+    "schema": "core",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "obliqui",
+        "deltoidi laterali"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 0,
+      "b": 2,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 16
+    },
+    "esecuzione": [
+      "Parti in appoggio sulle mani con le gambe larghe e il corpo in linea",
+      "Tocca la spalla opposta con una mano senza ruotare il bacino",
+      "Torna alla partenza e alterna"
+    ],
+    "errore": "Ruotare il bacino durante il tocco.",
+    "piu_facile": "plank",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "bird-dog",
+    "nome": "Bird dog",
+    "schema": "core",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "lombari",
+        "glutei"
+      ],
+      "secondari": [
+        "addominali",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 2,
+      "b": 2,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Mettiti a quattro zampe con la schiena neutra",
+      "Estendi un braccio e la gamba opposta mantenendo il bacino fermo",
+      "Torna alla partenza e alterna"
+    ],
+    "errore": "Inarcare la schiena o ruotare il bacino.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "dead-bug",
+    "nome": "Dead bug",
+    "schema": "core",
+    "tipo": "multiarticolare",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "flessori dell'anca"
+      ]
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 0,
+      "b": 2,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Sdraiati sulla schiena con braccia verso il soffitto e ginocchia piegate a 90 gradi",
+      "Estendi un braccio dietro la testa e la gamba opposta senza inarcare la schiena",
+      "Torna alla partenza e alterna"
+    ],
+    "errore": "Staccare la zona lombare dal pavimento.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "crunch",
+    "nome": "Crunch",
+    "schema": "core",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": []
+    },
+    "zone": [
+      "collo"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 20
+    },
+    "esecuzione": [
+      "Sdraiati sulla schiena con ginocchia piegate e le mani ai lati della testa",
+      "Solleva le spalle dal pavimento contraendo l'addome",
+      "Torna giù lentamente senza tirare il collo"
+    ],
+    "errore": "Tirare il collo con le mani.",
+    "piu_facile": null,
+    "piu_difficile": "crunch-inverso",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "crunch-bicicletta",
+    "nome": "Crunch a bicicletta",
+    "schema": "core",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali",
+        "obliqui"
+      ],
+      "secondari": [
+        "flessori dell'anca"
+      ]
+    },
+    "zone": [
+      "collo"
+    ],
+    "ritmo": {
+      "a": 1,
+      "pa": 0,
+      "b": 1,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 20
+    },
+    "esecuzione": [
+      "Sdraiati sulla schiena con le mani ai lati della testa",
+      "Porta un gomito verso il ginocchio opposto estendendo l'altra gamba",
+      "Alterna i lati con controllo senza tirare il collo"
+    ],
+    "errore": "Tirare il collo con le mani.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "superman",
+    "nome": "Superman",
+    "schema": "core",
+    "tipo": "isolamento",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "lombari"
+      ],
+      "secondari": [
+        "glutei",
+        "deltoidi posteriori"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 2,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Sdraiati a pancia in giù con le braccia in avanti",
+      "Solleva contemporaneamente braccia e gambe di pochi centimetri",
+      "Torna giù lentamente senza forzare"
+    ],
+    "errore": "Sollevare troppo la schiena inarcandola.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "mountain-climber",
+    "nome": "Mountain climber",
+    "schema": "core",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "quadricipiti",
+        "flessori dell'anca",
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 1,
+      "pa": 0,
+      "b": 1,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 20,
+      "max": 30
+    },
+    "esecuzione": [
+      "Parti in appoggio sulle mani con il corpo in linea",
+      "Porta un ginocchio verso il petto senza far salire il bacino",
+      "Alterna le gambe mantenendo il ritmo"
+    ],
+    "errore": "Alzare il bacino o far ondeggiare le spalle.",
+    "piu_facile": "plank",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "russian-twist",
+    "nome": "Russian twist",
+    "schema": "core",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "obliqui"
+      ],
+      "secondari": [
+        "addominali",
+        "flessori dell'anca"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 1,
+      "pa": 0,
+      "b": 1,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 20
+    },
+    "esecuzione": [
+      "Siediti con le ginocchia piegate e il busto leggermente inclinato indietro",
+      "Ruota il busto da un lato all'altro con la schiena dritta",
+      "Tieni addome contratto e piedi appoggiati o sollevati"
+    ],
+    "errore": "Muovere solo le braccia senza ruotare il busto.",
+    "piu_facile": "crunch-bicicletta",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "crunch-inverso",
+    "nome": "Crunch inverso",
+    "schema": "core",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "flessori dell'anca"
+      ]
+    },
+    "zone": [
+      "collo"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Sdraiati sulla schiena con ginocchia piegate e sollevate",
+      "Solleva il bacino di pochi centimetri avvicinando le ginocchia al petto",
+      "Torna giù lentamente senza dondolare"
+    ],
+    "errore": "Dondolare le gambe per aiutarsi.",
+    "piu_facile": "crunch",
+    "piu_difficile": "leg-raise-sdraiato",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "leg-raise-sdraiato",
+    "nome": "Sollevamento gambe sdraiato",
+    "schema": "core",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "flessori dell'anca"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Sdraiati sulla schiena con gambe tese e mani sotto i glutei",
+      "Solleva le gambe fino alla verticale senza staccare la zona lombare",
+      "Scendi lentamente senza far toccare i piedi a terra"
+    ],
+    "errore": "Inarcare la schiena in basso.",
+    "piu_facile": "crunch-inverso",
+    "piu_difficile": "knee-raise-alla-sbarra",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "knee-raise-alla-sbarra",
+    "nome": "Sollevamento ginocchia alla sbarra",
+    "schema": "core",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "flessori dell'anca",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Appenditi alla sbarra a braccia tese",
+      "Solleva le ginocchia verso il petto senza dondolare",
+      "Scendi lentamente a braccia tese"
+    ],
+    "errore": "Dondolare per darsi slancio.",
+    "piu_facile": "leg-raise-sdraiato",
+    "piu_difficile": "leg-raise-alla-sbarra",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "hollow-hold",
+    "nome": "Hollow body hold",
+    "schema": "core",
+    "tipo": "tenuta",
+    "livello": "intermedio",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "flessori dell'anca"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "tenuta": 20
+    },
+    "ripetizioni": {
+      "secondi": 20
+    },
+    "esecuzione": [
+      "Sdraiati sulla schiena e solleva spalle e gambe mantenendo la zona lombare a terra",
+      "Tieni le braccia lungo il corpo o sopra la testa",
+      "Respira normalmente per tutta la tenuta"
+    ],
+    "errore": "Inarcare la zona lombare.",
+    "piu_facile": "plank",
+    "piu_difficile": "v-up",
+    "carico": {
+      "tipo": "tenuta",
+      "attrezzo": null,
+      "partenza": 15
+    },
+    "per_lato": false
+  },
+  {
+    "id": "l-sit-con-ginocchia-piegate",
+    "nome": "L-sit con ginocchia piegate",
+    "schema": "core",
+    "tipo": "tenuta",
+    "livello": "intermedio",
+    "dove": "entrambi",
+    "attrezzi": [
+      "parallele"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "flessori dell'anca",
+        "tricipiti",
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "tenuta": 10
+    },
+    "ripetizioni": {
+      "secondi": 10
+    },
+    "esecuzione": [
+      "Sostieniti sulle parallele a braccia tese, spalle lontane dalle orecchie",
+      "Solleva le ginocchia piegate davanti a te",
+      "Tieni la posizione respirando normalmente"
+    ],
+    "errore": "Sollevare le spalle verso le orecchie.",
+    "piu_facile": "hollow-hold",
+    "piu_difficile": "l-sit",
+    "carico": {
+      "tipo": "tenuta",
+      "attrezzo": null,
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "l-sit",
+    "nome": "L-sit",
+    "schema": "core",
+    "tipo": "tenuta",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "parallele"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "flessori dell'anca",
+        "tricipiti",
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "tenuta": 10
+    },
+    "ripetizioni": {
+      "secondi": 10
+    },
+    "esecuzione": [
+      "Sostieniti sulle parallele a braccia tese, spalle lontane dalle orecchie",
+      "Solleva le gambe tese davanti a te fino alla posizione a L",
+      "Tieni la posizione respirando normalmente"
+    ],
+    "errore": "Piegare le ginocchia o sollevare le spalle.",
+    "piu_facile": "l-sit-con-ginocchia-piegate",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "tenuta",
+      "attrezzo": null,
+      "partenza": 5
+    },
+    "per_lato": false
+  },
+  {
+    "id": "v-up",
+    "nome": "V-up",
+    "schema": "core",
+    "tipo": "isolamento",
+    "livello": "esperto",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "flessori dell'anca"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Sdraiati sulla schiena con braccia e gambe tese",
+      "Solleva contemporaneamente busto e gambe fino a formare una V",
+      "Torna giù lentamente senza far toccare i piedi a terra"
+    ],
+    "errore": "Usare lo slancio e curvare la schiena.",
+    "piu_facile": "hollow-hold",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "leg-raise-alla-sbarra",
+    "nome": "Sollevamento gambe alla sbarra",
+    "schema": "core",
+    "tipo": "isolamento",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "flessori dell'anca",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 10
+    },
+    "esecuzione": [
+      "Appenditi alla sbarra a braccia tese",
+      "Solleva le gambe tese fino all'altezza dei fianchi o più su senza dondolare",
+      "Scendi lentamente a braccia tese"
+    ],
+    "errore": "Dondolare e usare lo slancio.",
+    "piu_facile": "knee-raise-alla-sbarra",
+    "piu_difficile": "toes-to-bar",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "toes-to-bar",
+    "nome": "Toes to bar",
+    "schema": "core",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "entrambi",
+    "attrezzi": [
+      "sbarra-trazioni"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "flessori dell'anca",
+        "dorsali",
+        "avambracci"
+      ]
+    },
+    "zone": [
+      "spalla",
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "tirata"
+    },
+    "ripetizioni": {
+      "min": 3,
+      "max": 8
+    },
+    "esecuzione": [
+      "Appenditi alla sbarra a braccia tese",
+      "Solleva le gambe tese fino a toccare la sbarra con i piedi",
+      "Scendi lentamente a braccia tese"
+    ],
+    "errore": "Dondolare in modo eccessivo.",
+    "piu_facile": "leg-raise-alla-sbarra",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "ab-wheel-in-ginocchio",
+    "nome": "Ruota addominale in ginocchio",
+    "schema": "core",
+    "tipo": "isolamento",
+    "livello": "esperto",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "dorsali",
+        "deltoidi anteriori",
+        "tricipiti"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 0,
+      "b": 2,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 5,
+      "max": 10
+    },
+    "esecuzione": [
+      "Inginocchiati e impugna la ruota con la schiena neutra",
+      "Fai rotolare la ruota in avanti mantenendo l'addome contratto",
+      "Torna indietro contraendo l'addome senza inarcare la schiena"
+    ],
+    "errore": "Inarcare la schiena allungandosi troppo.",
+    "piu_facile": "plank",
+    "piu_difficile": "ab-wheel-in-piedi",
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "ab-wheel-in-piedi",
+    "nome": "Ruota addominale in piedi",
+    "schema": "core",
+    "tipo": "isolamento",
+    "livello": "esperto",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "dorsali",
+        "deltoidi anteriori",
+        "tricipiti"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 3,
+      "pa": 0,
+      "b": 2,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 3,
+      "max": 6
+    },
+    "esecuzione": [
+      "Parti in piedi e impugna la ruota con la schiena neutra",
+      "Fai rotolare la ruota in avanti restando in controllo",
+      "Torna indietro contraendo addome e glutei"
+    ],
+    "errore": "Inarcare la schiena o scendere troppo in basso.",
+    "piu_facile": "ab-wheel-in-ginocchio",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "pallof-press",
+    "nome": "Pallof press",
+    "schema": "core",
+    "tipo": "isolamento",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "cavi"
+    ],
+    "muscoli": {
+      "principali": [
+        "obliqui"
+      ],
+      "secondari": [
+        "addominali",
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 12
+    },
+    "esecuzione": [
+      "Stai di lato al cavo con le mani al petto e i piedi alla larghezza delle spalle",
+      "Spingi le mani in avanti resistendo alla rotazione del busto",
+      "Torna al petto con controllo"
+    ],
+    "errore": "Ruotare il busto invece di resistere.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "cavi",
+      "partenza": 5
+    },
+    "per_lato": true
+  },
+  {
+    "id": "taglio-di-legna-ai-cavi",
+    "nome": "Taglio di legna ai cavi (woodchop)",
+    "schema": "core",
+    "tipo": "multiarticolare",
+    "livello": "intermedio",
+    "dove": "palestra",
+    "attrezzi": [
+      "cavi"
+    ],
+    "muscoli": {
+      "principali": [
+        "obliqui"
+      ],
+      "secondari": [
+        "addominali",
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "schiena"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 1,
+      "b": 3,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 12
+    },
+    "esecuzione": [
+      "Stai di lato al cavo alto con i piedi alla larghezza delle spalle",
+      "Porta il cavo in diagonale verso il basso ruotando il busto, braccia quasi tese",
+      "Torna lentamente alla partenza"
+    ],
+    "errore": "Usare solo le braccia senza ruotare il busto.",
+    "piu_facile": "pallof-press",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "kg",
+      "attrezzo": "cavi",
+      "partenza": 10
+    },
+    "per_lato": true
+  },
+  {
+    "id": "dragon-flag",
+    "nome": "Dragon flag",
+    "schema": "core",
+    "tipo": "multiarticolare",
+    "livello": "esperto",
+    "dove": "casa",
+    "attrezzi": [
+      "panca"
+    ],
+    "muscoli": {
+      "principali": [
+        "addominali"
+      ],
+      "secondari": [
+        "lombari",
+        "flessori dell'anca",
+        "deltoidi anteriori"
+      ]
+    },
+    "zone": [
+      "schiena",
+      "collo",
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 4,
+      "pa": 0,
+      "b": 2,
+      "pb": 0,
+      "parte": "discesa"
+    },
+    "ripetizioni": {
+      "min": 2,
+      "max": 5
+    },
+    "esecuzione": [
+      "Sdraiati sulla panca e afferra il bordo dietro la testa",
+      "Solleva il corpo sulle spalle mantenendolo rigido e in linea",
+      "Scendi lentamente senza piegare i fianchi"
+    ],
+    "errore": "Piegare i fianchi anziché mantenere il corpo in linea.",
+    "piu_facile": "leg-raise-alla-sbarra",
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "gatto-cammello",
+    "nome": "Gatto-cammello",
+    "schema": "mobilita",
+    "tipo": "mobilita",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "lombari"
+      ],
+      "secondari": [
+        "addominali"
+      ]
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 0,
+      "b": 2,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 12
+    },
+    "esecuzione": [
+      "Mettiti a quattro zampe con mani sotto le spalle e ginocchia sotto i fianchi",
+      "Inarca lentamente la schiena verso l'alto poi lasciala scendere",
+      "Respira e muoviti in modo fluido senza forzare"
+    ],
+    "errore": "Muovere troppo in fretta o forzare l'escursione.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "cerchi-con-le-braccia",
+    "nome": "Cerchi con le braccia",
+    "schema": "mobilita",
+    "tipo": "mobilita",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "deltoidi anteriori",
+        "deltoidi posteriori"
+      ],
+      "secondari": [
+        "deltoidi laterali",
+        "trapezio"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 0,
+      "b": 2,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 15
+    },
+    "esecuzione": [
+      "Stai in piedi con le braccia ai lati",
+      "Disegna cerchi ampi con le braccia in avanti e indietro",
+      "Mantieni il busto fermo e il collo rilassato"
+    ],
+    "errore": "Fare cerchi troppo piccoli o velocemente.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "apertura-toracica",
+    "nome": "Apertura toracica (open book)",
+    "schema": "mobilita",
+    "tipo": "mobilita",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "pettorali",
+        "obliqui"
+      ],
+      "secondari": [
+        "dorsali"
+      ]
+    },
+    "zone": [
+      "spalla"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 0,
+      "b": 2,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 10
+    },
+    "esecuzione": [
+      "Sdraiati su un fianco con le ginocchia piegate e le mani unite davanti",
+      "Apri il braccio superiore verso il lato opposto ruotando il busto",
+      "Torna alla partenza con controllo"
+    ],
+    "errore": "Sollevare il ginocchio superiore.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "affondo-con-rotazione",
+    "nome": "Affondo con rotazione (world's greatest stretch)",
+    "schema": "mobilita",
+    "tipo": "mobilita",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "flessori dell'anca",
+        "glutei"
+      ],
+      "secondari": [
+        "quadricipiti",
+        "obliqui"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 0,
+      "b": 2,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 8
+    },
+    "esecuzione": [
+      "Fai un affondo avanti con le mani a terra",
+      "Porta un braccio verso il cielo ruotando il busto",
+      "Torna alla partenza e cambia lato"
+    ],
+    "errore": "Perdere l'equilibrio per una rotazione troppo veloce.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "mobilita-anca-90-90",
+    "nome": "Mobilità dell'anca 90-90",
+    "schema": "mobilita",
+    "tipo": "mobilita",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "tappetino"
+    ],
+    "muscoli": {
+      "principali": [
+        "glutei"
+      ],
+      "secondari": [
+        "adduttori",
+        "flessori dell'anca"
+      ]
+    },
+    "zone": [
+      "anca"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 0,
+      "b": 2,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 6,
+      "max": 8
+    },
+    "esecuzione": [
+      "Siediti a terra con entrambe le ginocchia piegate a 90 gradi, una davanti e una di lato",
+      "Ruota il bacino portando le ginocchia dall'altro lato",
+      "Mantieni la schiena alta e muoviti con calma"
+    ],
+    "errore": "Forzare la rotazione se senti dolore.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "squat-profondo-tenuto",
+    "nome": "Squat profondo tenuto",
+    "schema": "mobilita",
+    "tipo": "mobilita",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "glutei"
+      ],
+      "secondari": [
+        "adduttori",
+        "lombari"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "tenuta": 20
+    },
+    "ripetizioni": {
+      "secondi": 20
+    },
+    "esecuzione": [
+      "Scendi in squat profondo con piedi leggermente più larghi delle spalle",
+      "Appoggia i gomiti all'interno delle ginocchia e tieni il petto alto",
+      "Respira normalmente senza forzare"
+    ],
+    "errore": "Staccare i talloni o curvare la schiena.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "mobilita-caviglia-al-muro",
+    "nome": "Mobilità della caviglia al muro",
+    "schema": "mobilita",
+    "tipo": "mobilita",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "polpacci"
+      ],
+      "secondari": []
+    },
+    "zone": [],
+    "ritmo": {
+      "a": 2,
+      "pa": 0,
+      "b": 2,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 10
+    },
+    "esecuzione": [
+      "Metti un piede vicino al muro e porta il ginocchio in avanti verso il muro",
+      "Mantieni il tallone appoggiato e il ginocchio sulla linea del piede",
+      "Torna indietro e ripeti"
+    ],
+    "errore": "Staccare il tallone da terra.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "mobilita-polsi",
+    "nome": "Mobilità dei polsi",
+    "schema": "mobilita",
+    "tipo": "mobilita",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "avambracci"
+      ],
+      "secondari": []
+    },
+    "zone": [
+      "polso-gomito"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 0,
+      "b": 2,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 8,
+      "max": 10
+    },
+    "esecuzione": [
+      "Mettiti a quattro zampe con le dita rivolte in avanti o di lato",
+      "Sposta il peso avanti e indietro con calma",
+      "Resta in una zona senza dolore"
+    ],
+    "errore": "Caricare troppo i polsi o forzare l'escursione.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  },
+  {
+    "id": "slanci-delle-gambe",
+    "nome": "Slanci delle gambe (leg swing)",
+    "schema": "mobilita",
+    "tipo": "mobilita",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "flessori dell'anca",
+        "glutei"
+      ],
+      "secondari": [
+        "femorali",
+        "adduttori"
+      ]
+    },
+    "zone": [
+      "anca"
+    ],
+    "ritmo": {
+      "a": 2,
+      "pa": 0,
+      "b": 2,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 10,
+      "max": 12
+    },
+    "esecuzione": [
+      "Appoggiati a un muro e porta una gamba avanti e indietro",
+      "Mantieni il busto alto e fermo",
+      "Aumenta gradualmente l'ampiezza senza forzare"
+    ],
+    "errore": "Dondolare con il busto.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": true
+  },
+  {
+    "id": "jumping-jack",
+    "nome": "Jumping jack",
+    "schema": "mobilita",
+    "tipo": "mobilita",
+    "livello": "principiante",
+    "dove": "casa",
+    "attrezzi": [
+      "corpo-libero"
+    ],
+    "muscoli": {
+      "principali": [
+        "quadricipiti",
+        "deltoidi laterali"
+      ],
+      "secondari": [
+        "polpacci",
+        "glutei"
+      ]
+    },
+    "zone": [
+      "ginocchio"
+    ],
+    "ritmo": {
+      "a": 1,
+      "pa": 0,
+      "b": 1,
+      "pb": 0,
+      "parte": "spinta"
+    },
+    "ripetizioni": {
+      "min": 20,
+      "max": 30
+    },
+    "esecuzione": [
+      "Stai in piedi con i piedi uniti e le braccia lungo i fianchi",
+      "Salta aprendo gambe e braccia lateralmente",
+      "Torna alla partenza atterrando morbido"
+    ],
+    "errore": "Atterrare con ginocchia rigide.",
+    "piu_facile": null,
+    "piu_difficile": null,
+    "carico": {
+      "tipo": "corpo",
+      "attrezzo": null,
+      "partenza": null
+    },
+    "per_lato": false
+  }
+]

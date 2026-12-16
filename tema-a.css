@@ -1,0 +1,368 @@
+/* Prova del trainer, tema A «Figura con volume»: fondo scuro modellato dalla luce,
+   ambra come accento. Le fasi si riconoscono dal colore d'accento (parola grande, barra,
+   alone dietro la figura, filo in alto): ambra = preparati, corallo = lavora,
+   azzurro = recupera, verde = fatto. I muscoli che lavorano si accendono sempre in ambra.
+   Titoli e numeri restano nel condensato tipo DIN. */
+
+:root {
+  --fondo: #17191C;
+  --fondo-alto: #2A2E34;
+  --carta: #1F2227;
+  --carta-2: #2A2E34;
+  --linea: rgb(236 231 224 / .12);
+  --chiaro: #ECE7E0;
+  --chiaro-2: #B5AEA5;
+  --scuro: #1B1C1F;
+  --ambra: #FFB547;
+  --corallo: #FF8A6B;
+  --azzurro: #72B8FF;
+  --verde: #5FD49B;
+
+  --f-cond: "DIN Condensed", "Bahnschrift Condensed", "Bahnschrift SemiBold Condensed", "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;
+  --f-testo: "Avenir Next", "Avenir", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --sx: max(20px, env(safe-area-inset-left));
+  --dx: max(20px, env(safe-area-inset-right));
+  color-scheme: dark;
+}
+
+/* Colori della scena: l'accento cambia con la fase dell'allenamento, il resto no. */
+body {
+  --accento: var(--ambra);
+  --palco: #24272C; /* fondo dei riquadri con il disegno (home e scheda) */
+  --testo: var(--chiaro);
+  --testo-2: var(--chiaro-2);
+  --traccia: rgb(236 231 224 / .14);
+  --numero: rgb(236 231 224 / .07);
+}
+body[data-fase="prepara"], body[data-fase="conto"] { --accento: var(--ambra); }
+body[data-fase="serie"] { --accento: var(--corallo); }
+body[data-fase="recupero"] { --accento: var(--azzurro); }
+body[data-fase="fine"] { --accento: var(--verde); }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--fondo); }
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: radial-gradient(120% 60% at 50% 0%, #2A2E34 0%, #1E2125 45%, var(--fondo) 80%) no-repeat var(--fondo);
+  color: var(--testo);
+  font: 400 17px/1.5 var(--f-testo);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .45; }
+:focus-visible { outline: 3px solid var(--accento); outline-offset: 3px; }
+[hidden] { display: none !important; }
+.solo-lettura { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- Tipografia ---------- */
+.titolo-grande, .titolo-medio, .fase-parola, .numero-gigante, .fine-titolo, .voce-es-num, .marchio, .det-fase, .conta, .fine-dati dd {
+  font-family: var(--f-cond);
+  font-weight: 700;
+  font-stretch: 75%;
+  letter-spacing: .005em;
+}
+.titolo-grande { font-size: clamp(52px, 14vw, 84px); line-height: .9; }
+.titolo-medio { font-size: clamp(40px, 10vw, 60px); line-height: .92; }
+.sottotitolo { font-size: 15px; font-weight: 600; color: var(--testo-2); margin-top: 28px; margin-bottom: 10px; }
+.lead { font-size: 18px; color: var(--testo-2); max-width: 34em; }
+.meta { color: var(--testo-2); margin-top: 8px; }
+
+/* ---------- Pulsanti ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 52px; padding: 0 22px;
+  border: 2px solid transparent; border-radius: 999px;
+  font-weight: 600; font-size: 17px; line-height: 1.1; text-align: center;
+  background: transparent; color: var(--testo);
+  touch-action: manipulation;
+}
+.btn-grande { min-height: 62px; font-size: 19px; padding: 0 28px; }
+.btn-giallo { background: var(--ambra); color: var(--scuro); }
+.btn-giallo:hover { background: #FFC266; }
+.btn-forte { background: var(--accento); color: var(--scuro); }
+.btn-contorno { border-color: rgb(236 231 224 / .45); }
+.btn-contorno:hover { border-color: var(--testo); }
+.btn-chiaro { background: var(--accento); color: var(--scuro); }
+.btn:active { transform: translateY(1px); }
+
+/* ---------- Schermata iniziale ---------- */
+.home {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: max(24px, env(safe-area-inset-top)) var(--dx) 0 var(--sx);
+}
+.marchio { font-size: 24px; line-height: 1; margin-bottom: 28px; color: var(--ambra); }
+.marchio span { font-family: var(--f-testo); font-weight: 500; font-size: 14px; color: var(--testo-2); margin-left: 8px; letter-spacing: 0; }
+.home-intro .lead { margin-top: 18px; }
+
+.preferenze { margin-top: 24px; border-top: 1px solid var(--linea); }
+.interruttore {
+  position: relative;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--linea);
+  cursor: pointer;
+}
+.int-testo { display: flex; flex-direction: column; }
+.int-testo b { font-weight: 600; }
+.int-testo small { font-size: 14px; color: var(--testo-2); }
+.interruttore input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.int-pista {
+  flex: none; position: relative; width: 52px; height: 32px; border-radius: 999px;
+  background: rgb(236 231 224 / .2); transition: background-color .2s;
+}
+.int-pista::after {
+  content: ""; position: absolute; top: 3px; left: 3px; width: 26px; height: 26px; border-radius: 50%;
+  background: var(--chiaro); transition: transform .2s;
+}
+.interruttore input:checked + .int-pista { background: var(--ambra); }
+.interruttore input:checked + .int-pista::after { transform: translateX(20px); background: var(--scuro); }
+.interruttore input:focus-visible + .int-pista { outline: 3px solid var(--ambra); outline-offset: 3px; }
+.interruttore input:disabled + .int-pista { opacity: .4; }
+
+.lista-esercizi { display: grid; gap: 12px; }
+.voce-es {
+  width: 100%;
+  display: grid; grid-template-columns: 26px 112px minmax(0, 1fr) 20px; align-items: center; gap: 14px;
+  padding: 10px 14px 10px 12px;
+  border: 0; border-radius: 24px;
+  background: var(--carta);
+  box-shadow: inset 0 0 0 1px var(--linea);
+  text-align: left;
+}
+.voce-es:hover { background: var(--carta-2); }
+.voce-es-num { font-size: 34px; line-height: 1; color: var(--testo-2); text-align: center; padding-top: 4px; }
+.voce-es-palco {
+  display: block; aspect-ratio: 6 / 5; border-radius: 16px; overflow: hidden;
+  background: radial-gradient(90% 80% at 45% 35%, #343840 0%, var(--palco) 60%, #1A1C20 100%);
+}
+.miniatura-svg { display: block; width: 100%; height: 100%; }
+.voce-es-testo { display: flex; flex-direction: column; gap: 2px; }
+.voce-es-nome { font-weight: 600; font-size: 18px; line-height: 1.2; }
+.voce-es-meta { font-size: 14px; color: var(--testo-2); }
+.voce-es-vai svg { width: 20px; height: 20px; fill: none; stroke: var(--testo-2); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
+.barra-inizia {
+  position: sticky; bottom: 0; z-index: 2;
+  margin: 0 calc(-1 * var(--dx)) 0 calc(-1 * var(--sx));
+  padding: 12px var(--dx) max(14px, env(safe-area-inset-bottom)) var(--sx);
+  background: var(--fondo);
+  box-shadow: 0 -1px 0 var(--linea);
+}
+.barra-inizia .btn { width: 100%; }
+
+/* ---------- Scheda dell'esercizio ---------- */
+.guarda {
+  max-width: 1200px; margin: 0 auto;
+  padding: max(14px, env(safe-area-inset-top)) var(--dx) max(32px, env(safe-area-inset-bottom)) var(--sx);
+}
+.btn-indietro {
+  display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 12px 0 4px; margin-left: -4px;
+  border: 0; background: none; font-weight: 600; color: var(--testo-2);
+}
+.btn-indietro svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.det-griglia { display: grid; gap: 22px; margin-top: 8px; }
+.det-palco {
+  position: relative; aspect-ratio: 6 / 5; border-radius: 28px; overflow: hidden;
+  background: radial-gradient(90% 80% at 45% 35%, #383C44 0%, var(--palco) 58%, #1A1C20 100%);
+  box-shadow: inset 0 0 0 1px var(--linea);
+}
+.det-palco .figura-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.det-didascalia { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; padding: 0 4px; }
+.det-fase-blocco { display: flex; flex-direction: column; min-width: 0; }
+.det-fase { font-size: 34px; line-height: 1; min-height: 1em; color: var(--ambra); }
+.det-ritmo { font-size: 14px; color: var(--testo-2); }
+.btn-play {
+  flex: none; min-height: 44px; padding: 0 16px;
+  border: 2px solid rgb(236 231 224 / .45); border-radius: 999px; background: transparent; font-size: 15px; font-weight: 600;
+}
+.muscoli { display: flex; flex-wrap: wrap; gap: 8px; }
+.muscoli li {
+  display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px 6px 10px;
+  border-radius: 999px; background: var(--carta-2); font-weight: 600; font-size: 15px;
+}
+.muscoli li::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--ambra); box-shadow: 0 0 8px 1px rgb(255 181 71 / .55); }
+.indicazioni { display: grid; gap: 10px; font-size: 18px; font-weight: 500; }
+.indicazioni li { display: grid; grid-template-columns: 18px 1fr; align-items: baseline; gap: 8px; }
+.indicazioni li::before { content: ""; width: 14px; height: 4px; border-radius: 2px; background: var(--ambra); transform: translateY(-4px); }
+#btn-inizia-det { width: 100%; margin-top: 28px; }
+
+/* ---------- Disegni degli esercizi (SVG in grafica A, scena-a.js) ---------- */
+.figura-svg { overflow: hidden; }
+
+/* Bollini numerati di «Prepara l'attrezzo» */
+.a-alone { fill: rgb(255 181 71 / .16); stroke: rgb(255 181 71 / .55); stroke-width: 1; }
+.a-punto { fill: var(--ambra); }
+.a-filo { fill: none; stroke: var(--ambra); stroke-width: 1.1; }
+.a-num { font: 700 10.5px var(--f-testo); fill: var(--scuro); }
+.a-num-grande { font-size: 13px; }
+
+/* ---------- Allenamento ---------- */
+.allenamento {
+  position: fixed; inset: 0;
+  display: grid; grid-template-rows: auto minmax(0, 1fr) auto;
+  padding: env(safe-area-inset-top) 0 0;
+  background: var(--fondo);
+  overflow: hidden;
+}
+/* Alone dietro la figura, tinto dal colore della fase, e filo d'accento in alto. */
+.allenamento::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(110% 58% at 46% 36%, color-mix(in srgb, var(--accento) 14%, #33373E) 0%, #212429 52%, #141618 100%);
+}
+.allenamento::after {
+  content: ""; position: fixed; left: 0; right: 0; top: 0; height: 4px; z-index: 3; pointer-events: none;
+  background: var(--accento);
+}
+.allenamento > :not(.solo-lettura) { position: relative; }
+.all-testa {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 10px;
+  padding: 12px var(--dx) 4px var(--sx);
+}
+.btn-testa {
+  min-height: 44px; padding: 0 16px; border-radius: 999px;
+  border: 2px solid rgb(236 231 224 / .45); background: transparent; font-weight: 600; font-size: 15px;
+}
+.all-titolo { text-align: center; min-width: 0; }
+.all-esercizio { font-weight: 600; font-size: 16px; line-height: 1.15; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.all-serie { font-size: 14px; color: var(--testo-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.all-icone { display: flex; gap: 6px; }
+.btn-icona {
+  width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%;
+  border: 2px solid rgb(236 231 224 / .45); background: transparent;
+}
+.btn-icona svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.btn-icona .pieno { fill: currentColor; }
+.btn-icona .barra-off { display: none; }
+.btn-icona[aria-pressed="false"] { opacity: .7; border-style: dashed; }
+.btn-icona[aria-pressed="false"] .barra-off { display: inline; }
+.btn-icona[aria-pressed="false"] .onde { display: none; }
+.btn-icona[aria-pressed="true"] { background: var(--chiaro); color: var(--scuro); border-color: var(--chiaro); }
+
+.all-palco { position: relative; min-height: 0; container-type: size; }
+.numero-gigante {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  font-size: 40vh; font-size: min(86cqh, 120cqw); line-height: 1; color: var(--numero);
+  font-variant-numeric: tabular-nums; user-select: none; pointer-events: none;
+  padding-top: .08em; /* il DIN condensato siede basso nella riga */
+}
+.all-palco .figura-svg { position: absolute; inset: 4% 3% 2%; width: 94%; height: 94%; }
+body.in-pausa .all-palco .figura-svg { opacity: .35; }
+
+.all-pannello {
+  display: flex; flex-direction: column; gap: 10px;
+  padding: 6px var(--dx) max(14px, env(safe-area-inset-bottom)) var(--sx);
+}
+.all-stato { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.fase-parola { font-size: clamp(40px, 11vw, 64px); line-height: .95; color: var(--accento); }
+.conta { font-size: 28px; line-height: 1; color: var(--testo-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.barra-tempo { height: 12px; border-radius: 6px; background: var(--traccia); overflow: hidden; }
+.barra-tempo span { display: block; height: 100%; background: var(--accento); transform-origin: left center; transform: scaleX(0); border-radius: 6px; }
+.tacche { display: flex; gap: 6px; }
+.tacche span { flex: 1; height: 6px; border-radius: 3px; background: var(--traccia); }
+.tacche span.fatta { background: var(--chiaro-2); }
+.tacche span.ora { background: var(--accento); }
+body:not([data-fase="serie"]) .tacche { display: none; }
+.all-pannello[data-tipo="prepara"] .barra-tempo { display: none; }
+.indicazione-viva { font-size: 19px; font-weight: 600; line-height: 1.3; min-height: 1.3em; }
+
+.comandi { display: flex; gap: 10px; margin-top: 4px; }
+.comandi .btn { flex: 1; min-height: 64px; font-size: 18px; padding: 0 12px; }
+.comandi #btn-pausa, .comandi #btn-inizia-serie { flex: 1.7; font-size: 20px; }
+
+/* ---------- Prepara l'attrezzo ---------- */
+.prep-righe { display: grid; gap: 8px; font-size: 18px; font-weight: 500; line-height: 1.3; }
+.prep-righe:empty { display: none; }
+.prep-righe li { display: grid; grid-template-columns: 18px 1fr; align-items: baseline; gap: 8px; }
+.prep-righe li::before { content: ""; width: 14px; height: 4px; border-radius: 2px; background: var(--accento); transform: translateY(-4px); }
+
+/* Legenda delle parti: stessi numeri dei bollini sul disegno. */
+.legenda { display: grid; gap: 12px; margin: 2px 0 4px; }
+.legenda li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 12px; align-items: start; }
+.leg-n {
+  width: 26px; height: 26px; margin-top: 1px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--ambra); color: var(--scuro); font: 700 14px/1 var(--f-testo);
+  box-shadow: 0 0 0 4px rgb(255 181 71 / .18);
+}
+.leg-testo { display: flex; flex-direction: column; font-size: 15px; line-height: 1.3; color: var(--testo-2); }
+.leg-testo b { color: var(--testo); font-weight: 600; font-size: 17px; }
+
+/* Con la legenda la schermata scorre: disegno grande in alto, legenda sotto, pulsanti sempre in fondo. */
+@media (max-width: 959px) {
+  .allenamento.con-legenda { overflow-y: auto; overscroll-behavior: contain; grid-template-rows: auto auto auto; }
+  .allenamento.con-legenda .all-palco { height: clamp(320px, 58vh, 520px); }
+  /* La panca è larga e bassa: riquadro meno alto, così la legenda sale. */
+  .allenamento.con-legenda[data-esercizio="panca"] .all-palco { height: clamp(250px, 40vh, 380px); }
+  .allenamento.con-legenda .all-pannello { padding-bottom: 0; }
+  .allenamento.con-legenda .comandi {
+    position: sticky; bottom: 0; z-index: 2;
+    margin: 4px calc(-1 * var(--dx)) 0 calc(-1 * var(--sx));
+    padding: 12px var(--dx) max(14px, env(safe-area-inset-bottom)) var(--sx);
+    background: var(--fondo); box-shadow: 0 -1px 0 var(--linea);
+  }
+}
+@media (min-width: 600px) and (max-width: 959px) {
+  .legenda { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+}
+
+/* ---------- Riepilogo ---------- */
+.fine {
+  min-height: 100vh; min-height: 100dvh; display: grid; align-items: end;
+  background: radial-gradient(110% 60% at 50% 30%, color-mix(in srgb, var(--accento) 12%, #2A2E34) 0%, #1E2125 55%, var(--fondo) 100%);
+}
+.fine-corpo {
+  width: 100%; max-width: 640px; margin: 0 auto;
+  padding: max(40px, env(safe-area-inset-top)) var(--dx) max(28px, env(safe-area-inset-bottom)) var(--sx);
+}
+.fine-titolo { font-size: clamp(96px, 30vw, 180px); line-height: .85; outline: none; color: var(--accento); }
+.fine-frase { font-size: 20px; line-height: 1.45; margin-top: 18px; max-width: 30em; }
+.fine-dati { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 34px 0; border-top: 1px solid var(--linea); padding-top: 18px; }
+.fine-dati dt { font-size: 14px; color: var(--testo-2); line-height: 1.25; }
+.fine-dati dd { font-size: 44px; line-height: 1; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.fine .btn { width: 100%; }
+
+/* ---------- Schermi larghi ---------- */
+@media (min-width: 960px) {
+  .home {
+    grid-template-columns: minmax(340px, 5fr) minmax(0, 7fr);
+    grid-template-areas: "intro lista" "cta lista";
+    column-gap: 64px; row-gap: 24px;
+    padding-top: 56px; padding-bottom: 48px;
+  }
+  .home-intro { grid-area: intro; }
+  .lista-esercizi { grid-area: lista; align-self: start; gap: 14px; }
+  .barra-inizia { grid-area: cta; position: static; margin: 0; padding: 0; background: none; box-shadow: none; align-self: start; }
+  .voce-es { grid-template-columns: 36px 200px minmax(0, 1fr) 22px; gap: 22px; padding: 14px 22px 14px 16px; }
+  .voce-es-num { font-size: 44px; }
+  .voce-es-nome { font-size: 22px; }
+  .voce-es-meta { font-size: 15px; }
+
+  .guarda { padding-top: 32px; }
+  .det-griglia { grid-template-columns: minmax(0, 7fr) minmax(320px, 5fr); gap: 48px; align-items: start; }
+  .det-testo { padding-top: 12px; }
+
+  .allenamento {
+    grid-template-columns: minmax(0, 1.35fr) minmax(360px, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    column-gap: 24px;
+  }
+  .all-testa { grid-column: 1 / -1; padding-top: 18px; }
+  .all-palco { grid-row: 2; grid-column: 1; margin-left: var(--sx); margin-bottom: 24px; }
+  .all-pannello { grid-row: 2; grid-column: 2; justify-content: center; padding-right: max(40px, var(--dx)); padding-bottom: 40px; max-width: 520px; gap: 14px; overflow-y: auto; }
+  .fase-parola { font-size: 72px; }
+}
+
+/* Transizioni e animazioni decorative ridotte; il gesto dell'esercizio (JavaScript) si muove sempre. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
